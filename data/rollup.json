@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "first": "2026-11-17",
-  "last": "2026-12-12",
-  "last_collected_at": "2026-12-13T00:01:26Z",
-  "last_attempt_at": "2026-12-13T00:01:26Z",
+  "last": "2026-12-13",
+  "last_collected_at": "2026-12-13T00:02:12Z",
+  "last_attempt_at": "2026-12-13T00:02:12Z",
   "days": [
     {
       "date": "2026-11-17",
@@ -394,6 +394,21 @@
       "hands_off": 4,
       "runs": 29,
       "runs_failed": 6
+    },
+    {
+      "date": "2026-12-13",
+      "status": "ok",
+      "partial": true,
+      "run": "https://github.com/securesign-pqc/ci/actions/runs/49043203653",
+      "syncs": 0,
+      "syncs_closed": 0,
+      "upstream_commits": 0,
+      "images": 0,
+      "alphas": 0,
+      "prs": 0,
+      "hands_off": 0,
+      "runs": 0,
+      "runs_failed": 0
     }
   ],
   "alphas": [
@@ -4454,7 +4469,7 @@
       "date": "2026-12-13",
       "repo": "dex",
       "behind": 2,
-      "age_hours": 34.96
+      "age_hours": 34.98
     },
     {
       "date": "2026-12-13",
@@ -4478,13 +4493,13 @@
       "date": "2026-12-13",
       "repo": "protobuf-specs",
       "behind": 1,
-      "age_hours": 0.2
+      "age_hours": 0.21
     },
     {
       "date": "2026-12-13",
       "repo": "rekor-tiles",
       "behind": 1,
-      "age_hours": 0.18
+      "age_hours": 0.19
     },
     {
       "date": "2026-12-13",
