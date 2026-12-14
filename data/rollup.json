@@ -2,8 +2,8 @@
   "schema": 1,
   "first": "2026-11-17",
   "last": "2026-12-14",
-  "last_collected_at": "2026-12-14T07:01:07Z",
-  "last_attempt_at": "2026-12-14T07:01:07Z",
+  "last_collected_at": "2026-12-14T08:00:57Z",
+  "last_attempt_at": "2026-12-14T08:00:57Z",
   "days": [
     {
       "date": "2026-11-17",
@@ -414,7 +414,7 @@
       "date": "2026-12-14",
       "status": "ok",
       "partial": true,
-      "run": "https://github.com/securesign-pqc/ci/actions/runs/49231533061",
+      "run": "https://github.com/securesign-pqc/ci/actions/runs/49240053014",
       "syncs": 0,
       "syncs_closed": 0,
       "upstream_commits": 0,
@@ -422,7 +422,7 @@
       "alphas": 0,
       "prs": 0,
       "hands_off": 0,
-      "runs": 5,
+      "runs": 6,
       "runs_failed": 0
     }
   ],
@@ -4664,8 +4664,8 @@
     {
       "date": "2026-12-14",
       "repo": "protobuf-specs",
-      "behind": 0,
-      "age_hours": null
+      "behind": 1,
+      "age_hours": 0.58
     },
     {
       "date": "2026-12-14",
