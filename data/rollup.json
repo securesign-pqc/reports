@@ -2,8 +2,8 @@
   "schema": 1,
   "first": "2026-11-17",
   "last": "2026-12-15",
-  "last_collected_at": "2026-12-15T09:01:26Z",
-  "last_attempt_at": "2026-12-15T09:01:26Z",
+  "last_collected_at": "2026-12-15T10:01:13Z",
+  "last_attempt_at": "2026-12-15T10:01:13Z",
   "days": [
     {
       "date": "2026-11-17",
@@ -429,7 +429,7 @@
       "date": "2026-12-15",
       "status": "ok",
       "partial": true,
-      "run": "https://github.com/securesign-pqc/ci/actions/runs/49503003505",
+      "run": "https://github.com/securesign-pqc/ci/actions/runs/49513710691",
       "syncs": 4,
       "syncs_closed": 0,
       "upstream_commits": 8,
@@ -437,7 +437,7 @@
       "alphas": 2,
       "prs": 6,
       "hands_off": 6,
-      "runs": 26,
+      "runs": 27,
       "runs_failed": 0
     }
   ],
