@@ -2,8 +2,8 @@
   "schema": 1,
   "first": "2026-11-17",
   "last": "2026-12-15",
-  "last_collected_at": "2026-12-15T08:01:23Z",
-  "last_attempt_at": "2026-12-15T08:01:23Z",
+  "last_collected_at": "2026-12-15T09:01:26Z",
+  "last_attempt_at": "2026-12-15T09:01:26Z",
   "days": [
     {
       "date": "2026-11-17",
@@ -429,7 +429,7 @@
       "date": "2026-12-15",
       "status": "ok",
       "partial": true,
-      "run": "https://github.com/securesign-pqc/ci/actions/runs/49493105036",
+      "run": "https://github.com/securesign-pqc/ci/actions/runs/49503003505",
       "syncs": 4,
       "syncs_closed": 0,
       "upstream_commits": 8,
@@ -437,7 +437,7 @@
       "alphas": 2,
       "prs": 6,
       "hands_off": 6,
-      "runs": 25,
+      "runs": 26,
       "runs_failed": 0
     }
   ],
@@ -2674,6 +2674,26 @@
         "soak": "success",
         "vulns": "success"
       }
+    },
+    {
+      "date": "2026-12-15",
+      "conclusion": null,
+      "url": "https://github.com/securesign-pqc/ci/actions/runs/49500471775",
+      "jobs": {
+        "changes": "success",
+        "kind (1.33)": "success",
+        "kind (1.34)": "success",
+        "kind (1.35)": "success",
+        "microshift (4.20)": "success",
+        "microshift (4.21)": "success",
+        "microshift (4.22)": "success",
+        "microshift (5.0)": "success",
+        "rebuild (rekor-tiles)": "success",
+        "rebuild (timestamp-authority)": "success",
+        "report": "success",
+        "soak": null,
+        "vulns": "success"
+      }
     }
   ],
   "soak": [
@@ -3138,6 +3158,13 @@
       "date": "2026-12-14",
       "fix": 0,
       "baking": 8,
+      "nofix": 0,
+      "repos": 11
+    },
+    {
+      "date": "2026-12-15",
+      "fix": 7,
+      "baking": 0,
       "nofix": 0,
       "repos": 11
     }
