@@ -8,10 +8,10 @@
     "to": "2026-12-16T00:00:00Z"
   },
   "run": {
-    "id": "49484047520",
-    "url": "https://github.com/securesign-pqc/ci/actions/runs/49484047520",
+    "id": "49493105036",
+    "url": "https://github.com/securesign-pqc/ci/actions/runs/49493105036",
     "ci": "91bd4c4a8dbe03a87d863bb4279ce82b5f9dcb4d",
-    "collected_at": "2026-12-15T07:01:14Z"
+    "collected_at": "2026-12-15T08:01:23Z"
   },
   "syncs": [
     {
@@ -974,6 +974,31 @@
         "update / Update bump PRs": "success",
         "update / Complete job": "success"
       }
+    },
+    {
+      "repo": "ci",
+      "workflow": "sealhouse-replaces",
+      "id": 49488525978,
+      "event": "workflow_dispatch",
+      "branch": "main",
+      "sha": "91bd4c4a8dbe03a87d863bb4279ce82b5f9dcb4d",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-15T07:30:07Z",
+      "updated_at": "2026-12-15T07:30:46Z",
+      "url": "https://github.com/securesign-pqc/ci/actions/runs/49488525978",
+      "jobs": [
+        "replaces"
+      ],
+      "steps": {
+        "replaces / Set up job": "success",
+        "replaces / Scripts": "success",
+        "replaces / Release what changed": "success",
+        "replaces / Consumers": "success",
+        "replaces / Promotions": "success",
+        "replaces / Removable": "success",
+        "replaces / Complete job": "success"
+      }
     }
   ],
   "nightly": [],
@@ -981,7 +1006,7 @@
   "vulns": [],
   "watch": [],
   "snapshot": {
-    "at": "2026-12-15T07:01:14Z",
+    "at": "2026-12-15T08:01:23Z",
     "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.116",
     "behind": [
       {
