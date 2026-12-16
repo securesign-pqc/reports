@@ -8,10 +8,10 @@
     "to": "2026-12-17T00:00:00Z"
   },
   "run": {
-    "id": "49878833423",
-    "url": "https://github.com/securesign-pqc/ci/actions/runs/49878833423",
+    "id": "49891372075",
+    "url": "https://github.com/securesign-pqc/ci/actions/runs/49891372075",
     "ci": "0ee96d217d1a21269f2ca1a4c0d5da35e27dbcfd",
-    "collected_at": "2026-12-16T19:02:06Z"
+    "collected_at": "2026-12-16T20:02:30Z"
   },
   "syncs": [
     {
@@ -3965,7 +3965,7 @@
     }
   ],
   "snapshot": {
-    "at": "2026-12-16T19:02:06Z",
+    "at": "2026-12-16T20:02:30Z",
     "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.124",
     "behind": [
       {
@@ -3975,8 +3975,8 @@
       },
       {
         "repo": "dex",
-        "behind": 0,
-        "oldest_at": null
+        "behind": 3,
+        "oldest_at": "2026-12-16T19:29:37Z"
       },
       {
         "repo": "fulcio",
@@ -4139,7 +4139,7 @@
             "label": "5276",
             "title": "test(server): accept the version query on the stylesheet link (#55)",
             "pr": {
-              "state": "open",
+              "state": "merged",
               "head": "50570c478b18ed29825fca18ce0ccbdb6bcbbbab",
               "url": "https://github.com/dexidp/dex/pull/5276",
               "number": 5276,
