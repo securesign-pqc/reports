@@ -2,8 +2,8 @@
   "schema": 1,
   "first": "2026-11-17",
   "last": "2026-12-16",
-  "last_collected_at": "2026-12-16T09:01:39Z",
-  "last_attempt_at": "2026-12-16T09:01:39Z",
+  "last_collected_at": "2026-12-16T10:01:56Z",
+  "last_attempt_at": "2026-12-16T10:01:56Z",
   "days": [
     {
       "date": "2026-11-17",
@@ -444,15 +444,15 @@
       "date": "2026-12-16",
       "status": "ok",
       "partial": true,
-      "run": "https://github.com/securesign-pqc/ci/actions/runs/49759005330",
+      "run": "https://github.com/securesign-pqc/ci/actions/runs/49769970237",
       "syncs": 2,
       "syncs_closed": 0,
       "upstream_commits": 13,
       "images": 6,
-      "alphas": 0,
-      "prs": 9,
-      "hands_off": 9,
-      "runs": 30,
+      "alphas": 4,
+      "prs": 12,
+      "hands_off": 12,
+      "runs": 48,
       "runs_failed": 0
     }
   ],
@@ -1746,6 +1746,81 @@
             "sync_to_image": 0.05,
             "image_to_bump": 0.29,
             "bump_to_alpha": 0.25
+          }
+        }
+      ]
+    },
+    {
+      "csv": "secure-sign-pqc-operator.v0.1.0-alpha.117",
+      "at": "2026-12-16T09:12:23Z",
+      "operator_commit": "e9557ffea88d75398595032dcedebb0daabf25b9",
+      "components": []
+    },
+    {
+      "csv": "secure-sign-pqc-operator.v0.1.0-alpha.118",
+      "at": "2026-12-16T09:30:24Z",
+      "operator_commit": "af9e20b373fe052d53a225a52b2c32d2ba0c2fc1",
+      "components": [
+        {
+          "repo": "fulcio",
+          "commit": "7e5aadd349bcc8d44a1ec2269c8d698c1a5b2f1d",
+          "upstream": null,
+          "synced_at": null,
+          "image_at": "2026-12-16T08:55:38Z",
+          "bump_at": "2026-12-16T09:17:46Z",
+          "hours": {
+            "newest_to_alpha": null,
+            "oldest_to_alpha": null,
+            "upstream_to_sync": null,
+            "sync_to_image": null,
+            "image_to_bump": 0.37,
+            "bump_to_alpha": 0.21
+          }
+        }
+      ]
+    },
+    {
+      "csv": "secure-sign-pqc-operator.v0.1.0-alpha.119",
+      "at": "2026-12-16T09:42:33Z",
+      "operator_commit": "47a7ac6303dbd156daf68fb36c1b61be7b7c0ed6",
+      "components": [
+        {
+          "repo": "rekor-tiles",
+          "commit": "d3ace192e0674bb479c29a97450a0b1349985b7e",
+          "upstream": null,
+          "synced_at": null,
+          "image_at": "2026-12-16T08:56:01Z",
+          "bump_at": "2026-12-16T09:26:22Z",
+          "hours": {
+            "newest_to_alpha": null,
+            "oldest_to_alpha": null,
+            "upstream_to_sync": null,
+            "sync_to_image": null,
+            "image_to_bump": 0.51,
+            "bump_to_alpha": 0.27
+          }
+        }
+      ]
+    },
+    {
+      "csv": "secure-sign-pqc-operator.v0.1.0-alpha.120",
+      "at": "2026-12-16T09:55:43Z",
+      "operator_commit": "5a0687df4555cacc917b814dbcd1267a33fe2b47",
+      "components": [
+        {
+          "repo": "timestamp-authority",
+          "commit": "488bae3093bb95dbd20b86d5a44f545a4677218c",
+          "upstream": null,
+          "synced_at": null,
+          "image_at": "2026-12-16T08:58:07Z",
+          "bump_at": "2026-12-16T09:34:53Z",
+          "hours": {
+            "newest_to_alpha": null,
+            "oldest_to_alpha": null,
+            "upstream_to_sync": null,
+            "sync_to_image": null,
+            "image_to_bump": 0.61,
+            "bump_to_alpha": 0.35
           }
         }
       ]
@@ -4997,32 +5072,7 @@
       "age_hours": null
     }
   ],
-  "open_prs": [
-    {
-      "repo": "secure-sign-pqc-operator",
-      "pr": 132,
-      "title": "Bump the 2.0 fulcio image to fulcio rhtas/main 7e5aadd349bc",
-      "author": "sealhouse-bot[bot]",
-      "opened_at": "2026-12-16T08:56:24Z",
-      "kind": "bump"
-    },
-    {
-      "repo": "secure-sign-pqc-operator",
-      "pr": 133,
-      "title": "Bump the 2.0 rekor-v3 image to rekor-tiles rhtas/main d3ace192e067",
-      "author": "sealhouse-bot[bot]",
-      "opened_at": "2026-12-16T08:56:37Z",
-      "kind": "bump"
-    },
-    {
-      "repo": "secure-sign-pqc-operator",
-      "pr": 134,
-      "title": "Bump the 2.0 tsa image to timestamp-authority rhtas/main 488bae3093bb",
-      "author": "sealhouse-bot[bot]",
-      "opened_at": "2026-12-16T08:58:50Z",
-      "kind": "bump"
-    }
-  ],
+  "open_prs": [],
   "carries": [
     {
       "repo": "cosign",
@@ -5939,5 +5989,5 @@
       ]
     }
   ],
-  "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.116"
+  "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.120"
 }
