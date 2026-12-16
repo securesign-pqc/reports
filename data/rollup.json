@@ -2,8 +2,8 @@
   "schema": 1,
   "first": "2026-11-17",
   "last": "2026-12-16",
-  "last_collected_at": "2026-12-16T10:01:56Z",
-  "last_attempt_at": "2026-12-16T10:01:56Z",
+  "last_collected_at": "2026-12-16T11:01:39Z",
+  "last_attempt_at": "2026-12-16T11:01:39Z",
   "days": [
     {
       "date": "2026-11-17",
@@ -444,15 +444,15 @@
       "date": "2026-12-16",
       "status": "ok",
       "partial": true,
-      "run": "https://github.com/securesign-pqc/ci/actions/runs/49769970237",
+      "run": "https://github.com/securesign-pqc/ci/actions/runs/49780904531",
       "syncs": 2,
       "syncs_closed": 0,
       "upstream_commits": 13,
-      "images": 6,
-      "alphas": 4,
-      "prs": 12,
-      "hands_off": 12,
-      "runs": 48,
+      "images": 11,
+      "alphas": 6,
+      "prs": 27,
+      "hands_off": 27,
+      "runs": 87,
       "runs_failed": 0
     }
   ],
@@ -1821,6 +1821,35 @@
             "sync_to_image": null,
             "image_to_bump": 0.61,
             "bump_to_alpha": 0.35
+          }
+        }
+      ]
+    },
+    {
+      "csv": "secure-sign-pqc-operator.v0.1.0-alpha.121",
+      "at": "2026-12-16T10:42:15Z",
+      "operator_commit": "8524ba2bb04fc2f529bbcf4d8d123c8e795e72f7",
+      "components": []
+    },
+    {
+      "csv": "secure-sign-pqc-operator.v0.1.0-alpha.122",
+      "at": "2026-12-16T10:57:04Z",
+      "operator_commit": "3b1218d1246486188c63e1fbd69c441ff9130f12",
+      "components": [
+        {
+          "repo": "fulcio",
+          "commit": "682d7c01547da4232a6ff5a7db8ebf15aab503ea",
+          "upstream": null,
+          "synced_at": null,
+          "image_at": "2026-12-16T10:25:48Z",
+          "bump_at": "2026-12-16T10:43:00Z",
+          "hours": {
+            "newest_to_alpha": null,
+            "oldest_to_alpha": null,
+            "upstream_to_sync": null,
+            "sync_to_image": null,
+            "image_to_bump": 0.29,
+            "bump_to_alpha": 0.23
           }
         }
       ]
@@ -3294,43 +3323,43 @@
   ],
   "pins": [
     {
-      "date": "2026-12-15T10:15:41Z",
+      "date": "2026-12-16T10:15:34Z",
       "pin": "HI_GO_BUILDER",
       "policy": "follow",
       "state": "ok",
       "pinned": "1.27.5",
       "pinned_built": "2026-12-09T05:31:06Z",
       "latest": "1.27.5",
-      "latest_built": "2026-12-14T20:04:10Z",
+      "latest_built": "2026-12-15T23:43:18Z",
       "take": "",
       "problem": ""
     },
     {
-      "date": "2026-12-15T10:15:41Z",
+      "date": "2026-12-16T10:15:34Z",
       "pin": "HI_CORE_RUNTIME",
       "policy": "follow",
-      "state": "ok",
+      "state": "stale",
       "pinned": "2.43",
       "pinned_built": "2026-12-07T21:08:52Z",
       "latest": "2.43",
-      "latest_built": "2026-12-14T20:29:31Z",
-      "take": "",
-      "problem": ""
+      "latest_built": "2026-12-15T22:12:29Z",
+      "take": "registry.access.redhat.com/hi/core-runtime:latest@sha256:d646bd05ccbc3232c709ea4a72a143b0c8403af99a859c2ecba042b06ed5fcf2",
+      "problem": "HI_CORE_RUNTIME: the pin is 8 days behind registry.access.redhat.com/hi/core-runtime:latest; HI_CORE_RUNTIME: pin HI_CORE_RUNTIME=registry.access.redhat.com/hi/core-runtime:latest@sha256:d646bd05ccbc3232c709ea4a72a143b0c8403af99a859c2ecba042b06ed5fcf2"
     },
     {
-      "date": "2026-12-15T10:15:41Z",
+      "date": "2026-12-16T10:15:34Z",
       "pin": "HI_NGINX",
       "policy": "follow",
       "state": "ok",
       "pinned": "1.30.9",
       "pinned_built": "2026-12-10T23:54:31Z",
       "latest": "1.30.9",
-      "latest_built": "2026-12-14T20:19:31Z",
+      "latest_built": "2026-12-15T23:59:15Z",
       "take": "",
       "problem": ""
     },
     {
-      "date": "2026-12-15T10:15:41Z",
+      "date": "2026-12-16T10:15:34Z",
       "pin": "OPM",
       "policy": "release",
       "state": "ok",
@@ -3342,7 +3371,7 @@
       "problem": ""
     },
     {
-      "date": "2026-12-15T10:15:41Z",
+      "date": "2026-12-16T10:15:34Z",
       "pin": "KIND_NODE",
       "policy": "none",
       "state": "unwatched",
@@ -3354,7 +3383,7 @@
       "problem": ""
     },
     {
-      "date": "2026-12-15T10:15:41Z",
+      "date": "2026-12-16T10:15:34Z",
       "pin": "REGISTRY",
       "policy": "none",
       "state": "unwatched",
@@ -3366,7 +3395,7 @@
       "problem": ""
     },
     {
-      "date": "2026-12-15T10:15:41Z",
+      "date": "2026-12-16T10:15:34Z",
       "pin": "MICROSHIFT",
       "policy": "minor",
       "state": "ok",
@@ -3378,7 +3407,7 @@
       "problem": ""
     },
     {
-      "date": "2026-12-15T10:15:41Z",
+      "date": "2026-12-16T10:15:34Z",
       "pin": "Go",
       "policy": "go",
       "state": "ok",
@@ -5139,6 +5168,13 @@
           "label": "drop",
           "title": "Fix GO-2026-7051",
           "pr": null
+        },
+        {
+          "sha": "d3338ce16f8b703b383edf3d0291a275205b8d8a",
+          "at": "2026-12-16T10:25:23Z",
+          "label": "drop",
+          "title": "Pin ci 0ee96d217d1a",
+          "pr": null
         }
       ]
     },
@@ -5208,6 +5244,13 @@
           "at": "2026-12-16T08:53:27Z",
           "label": "drop",
           "title": "Fix GO-2026-7051",
+          "pr": null
+        },
+        {
+          "sha": "3fe29c9e6a9f58d7c619a3e25d3ad39a3eb79de7",
+          "at": "2026-12-16T10:22:59Z",
+          "label": "drop",
+          "title": "Pin ci 0ee96d217d1a",
           "pr": null
         }
       ]
@@ -5290,6 +5333,13 @@
           "at": "2026-12-16T08:52:48Z",
           "label": "drop",
           "title": "Fix GO-2026-7051",
+          "pr": null
+        },
+        {
+          "sha": "682d7c01547da4232a6ff5a7db8ebf15aab503ea",
+          "at": "2026-12-16T10:23:05Z",
+          "label": "drop",
+          "title": "Pin ci 0ee96d217d1a",
           "pr": null
         }
       ]
@@ -5436,6 +5486,13 @@
           "label": "drop",
           "title": "Pin ci 91bd4c4a8dbe",
           "pr": null
+        },
+        {
+          "sha": "6b9bad7fd8bc61b4b3702f565a3dc096033439a8",
+          "at": "2026-12-16T10:21:07Z",
+          "label": "drop",
+          "title": "Pin ci 0ee96d217d1a",
+          "pr": null
         }
       ]
     },
@@ -5490,6 +5547,13 @@
           "label": "drop",
           "title": "Pin ci 91bd4c4a8dbe",
           "pr": null
+        },
+        {
+          "sha": "906e8f3a52043f636daa4b90b2f1389c18584eb7",
+          "at": "2026-12-16T10:23:13Z",
+          "label": "drop",
+          "title": "Pin ci 0ee96d217d1a",
+          "pr": null
         }
       ]
     },
@@ -5522,6 +5586,13 @@
           "at": "2026-12-13T14:43:59Z",
           "label": "drop",
           "title": "Pin ci 91bd4c4a8dbe",
+          "pr": null
+        },
+        {
+          "sha": "eb52048582b09a18ffffa176e8223f08edeb6795",
+          "at": "2026-12-16T10:21:15Z",
+          "label": "drop",
+          "title": "Pin ci 0ee96d217d1a",
           "pr": null
         }
       ]
@@ -5599,6 +5670,13 @@
           "at": "2026-12-16T08:53:35Z",
           "label": "drop",
           "title": "Fix GO-2026-7051",
+          "pr": null
+        },
+        {
+          "sha": "4709d07f0c3dacb0ec4672ba53a234e580e80e77",
+          "at": "2026-12-16T10:23:20Z",
+          "label": "drop",
+          "title": "Pin ci 0ee96d217d1a",
           "pr": null
         }
       ]
@@ -5829,6 +5907,13 @@
           "label": "drop",
           "title": "Fix GO-2026-7051",
           "pr": null
+        },
+        {
+          "sha": "12335d314acea37ed1143421ae44a9e146d5765c",
+          "at": "2026-12-16T10:23:26Z",
+          "label": "drop",
+          "title": "Pin ci 0ee96d217d1a",
+          "pr": null
         }
       ]
     },
@@ -5875,6 +5960,13 @@
           "at": "2026-12-13T14:46:19Z",
           "label": "drop",
           "title": "Pin ci 91bd4c4a8dbe",
+          "pr": null
+        },
+        {
+          "sha": "f9d2949c85cca907add5b5095aef67a28ee5ead6",
+          "at": "2026-12-16T10:23:33Z",
+          "label": "drop",
+          "title": "Pin ci 0ee96d217d1a",
           "pr": null
         }
       ]
@@ -5929,6 +6021,13 @@
           "at": "2026-12-16T08:55:22Z",
           "label": "drop",
           "title": "Fix GO-2026-7051",
+          "pr": null
+        },
+        {
+          "sha": "8990425b9609884b10251a3dba59ca43740afc2e",
+          "at": "2026-12-16T10:24:41Z",
+          "label": "drop",
+          "title": "Pin ci 0ee96d217d1a",
           "pr": null
         }
       ]
@@ -5989,5 +6088,5 @@
       ]
     }
   ],
-  "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.120"
+  "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.122"
 }
