@@ -2,8 +2,8 @@
   "schema": 1,
   "first": "2026-11-17",
   "last": "2026-12-16",
-  "last_collected_at": "2026-12-16T08:01:09Z",
-  "last_attempt_at": "2026-12-16T08:01:09Z",
+  "last_collected_at": "2026-12-16T09:01:39Z",
+  "last_attempt_at": "2026-12-16T09:01:39Z",
   "days": [
     {
       "date": "2026-11-17",
@@ -444,15 +444,15 @@
       "date": "2026-12-16",
       "status": "ok",
       "partial": true,
-      "run": "https://github.com/securesign-pqc/ci/actions/runs/49748905284",
+      "run": "https://github.com/securesign-pqc/ci/actions/runs/49759005330",
       "syncs": 2,
       "syncs_closed": 0,
       "upstream_commits": 13,
-      "images": 1,
+      "images": 6,
       "alphas": 0,
-      "prs": 2,
-      "hands_off": 2,
-      "runs": 11,
+      "prs": 9,
+      "hands_off": 9,
+      "runs": 30,
       "runs_failed": 0
     }
   ],
@@ -2710,6 +2710,21 @@
         "soak": "success",
         "vulns": "success"
       }
+    },
+    {
+      "date": "2026-12-16",
+      "conclusion": "success",
+      "url": "https://github.com/securesign-pqc/ci/actions/runs/49756441615",
+      "jobs": {
+        "changes": "success",
+        "kind": "skipped",
+        "microshift": "skipped",
+        "rebuild (cosign)": "success",
+        "record": "success",
+        "report": "success",
+        "soak": "skipped",
+        "vulns": "success"
+      }
     }
   ],
   "soak": [
@@ -3189,6 +3204,13 @@
     },
     {
       "date": "2026-12-15",
+      "fix": 7,
+      "baking": 0,
+      "nofix": 0,
+      "repos": 11
+    },
+    {
+      "date": "2026-12-16",
       "fix": 7,
       "baking": 0,
       "nofix": 0,
@@ -4975,7 +4997,32 @@
       "age_hours": null
     }
   ],
-  "open_prs": [],
+  "open_prs": [
+    {
+      "repo": "secure-sign-pqc-operator",
+      "pr": 132,
+      "title": "Bump the 2.0 fulcio image to fulcio rhtas/main 7e5aadd349bc",
+      "author": "sealhouse-bot[bot]",
+      "opened_at": "2026-12-16T08:56:24Z",
+      "kind": "bump"
+    },
+    {
+      "repo": "secure-sign-pqc-operator",
+      "pr": 133,
+      "title": "Bump the 2.0 rekor-v3 image to rekor-tiles rhtas/main d3ace192e067",
+      "author": "sealhouse-bot[bot]",
+      "opened_at": "2026-12-16T08:56:37Z",
+      "kind": "bump"
+    },
+    {
+      "repo": "secure-sign-pqc-operator",
+      "pr": 134,
+      "title": "Bump the 2.0 tsa image to timestamp-authority rhtas/main 488bae3093bb",
+      "author": "sealhouse-bot[bot]",
+      "opened_at": "2026-12-16T08:58:50Z",
+      "kind": "bump"
+    }
+  ],
   "carries": [
     {
       "repo": "cosign",
@@ -5034,6 +5081,13 @@
           "at": "2026-12-13T14:49:25Z",
           "label": "drop",
           "title": "Pin ci 91bd4c4a8dbe",
+          "pr": null
+        },
+        {
+          "sha": "ab1534c8d9da72e5b1e78c10ba04e03c9f458892",
+          "at": "2026-12-16T08:55:56Z",
+          "label": "drop",
+          "title": "Fix GO-2026-7051",
           "pr": null
         }
       ]
@@ -5097,6 +5151,13 @@
           "at": "2026-12-13T14:46:36Z",
           "label": "drop",
           "title": "Pin ci 91bd4c4a8dbe",
+          "pr": null
+        },
+        {
+          "sha": "25ce276e5e030fd554b3b66d0397fce986143410",
+          "at": "2026-12-16T08:53:27Z",
+          "label": "drop",
+          "title": "Fix GO-2026-7051",
           "pr": null
         }
       ]
@@ -5172,6 +5233,13 @@
           "at": "2026-12-13T14:45:57Z",
           "label": "drop",
           "title": "Pin ci 91bd4c4a8dbe",
+          "pr": null
+        },
+        {
+          "sha": "7e5aadd349bcc8d44a1ec2269c8d698c1a5b2f1d",
+          "at": "2026-12-16T08:52:48Z",
+          "label": "drop",
+          "title": "Fix GO-2026-7051",
           "pr": null
         }
       ]
@@ -5475,6 +5543,13 @@
           "label": "drop",
           "title": "Pin ci 91bd4c4a8dbe",
           "pr": null
+        },
+        {
+          "sha": "d3ace192e0674bb479c29a97450a0b1349985b7e",
+          "at": "2026-12-16T08:53:35Z",
+          "label": "drop",
+          "title": "Fix GO-2026-7051",
+          "pr": null
         }
       ]
     },
@@ -5697,6 +5772,13 @@
           "label": "drop",
           "title": "Pin ci 91bd4c4a8dbe",
           "pr": null
+        },
+        {
+          "sha": "4f936ff8d26542d277902199828ddb9c7c1a9ba1",
+          "at": "2026-12-16T08:52:58Z",
+          "label": "drop",
+          "title": "Fix GO-2026-7051",
+          "pr": null
         }
       ]
     },
@@ -5790,6 +5872,13 @@
           "at": "2026-12-13T14:47:35Z",
           "label": "drop",
           "title": "Pin ci 91bd4c4a8dbe",
+          "pr": null
+        },
+        {
+          "sha": "488bae3093bb95dbd20b86d5a44f545a4677218c",
+          "at": "2026-12-16T08:55:22Z",
+          "label": "drop",
+          "title": "Fix GO-2026-7051",
           "pr": null
         }
       ]
