@@ -2,8 +2,8 @@
   "schema": 1,
   "first": "2026-11-17",
   "last": "2026-12-17",
-  "last_collected_at": "2026-12-17T07:01:16Z",
-  "last_attempt_at": "2026-12-17T07:01:16Z",
+  "last_collected_at": "2026-12-17T08:01:01Z",
+  "last_attempt_at": "2026-12-17T08:01:01Z",
   "days": [
     {
       "date": "2026-11-17",
@@ -459,7 +459,7 @@
       "date": "2026-12-17",
       "status": "ok",
       "partial": true,
-      "run": "https://github.com/securesign-pqc/ci/actions/runs/49996807480",
+      "run": "https://github.com/securesign-pqc/ci/actions/runs/50005753665",
       "syncs": 2,
       "syncs_closed": 0,
       "upstream_commits": 5,
@@ -467,7 +467,7 @@
       "alphas": 0,
       "prs": 4,
       "hands_off": 2,
-      "runs": 13,
+      "runs": 14,
       "runs_failed": 0
     }
   ],
@@ -5222,7 +5222,16 @@
       "age_hours": null
     }
   ],
-  "open_prs": [],
+  "open_prs": [
+    {
+      "repo": "ci",
+      "pr": 91,
+      "title": "replaces.lock: github.com/sigstore/fulcio => github.com/securesign-pqc/fulcio v1.10.3-rhtas.3",
+      "author": "sealhouse-bot[bot]",
+      "opened_at": "2026-12-17T07:30:23Z",
+      "kind": "other"
+    }
+  ],
   "carries": [
     {
       "repo": "cosign",
