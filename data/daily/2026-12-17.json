@@ -8,14 +8,27 @@
     "to": "2026-12-18T00:00:00Z"
   },
   "run": {
-    "id": "49937037835",
-    "url": "https://github.com/securesign-pqc/ci/actions/runs/49937037835",
-    "ci": "0ee96d217d1a21269f2ca1a4c0d5da35e27dbcfd",
-    "collected_at": "2026-12-17T00:03:44Z"
+    "id": "49943153418",
+    "url": "https://github.com/securesign-pqc/ci/actions/runs/49943153418",
+    "ci": "debb36a0342ec2981c8c561e9124f98b77304196",
+    "collected_at": "2026-12-17T00:38:52Z"
   },
   "syncs": [],
   "images": [],
-  "prs": [],
+  "prs": [
+    {
+      "repo": "ci",
+      "pr": 89,
+      "title": "Show a stale pin as current in the report once images.lock holds the …",
+      "kind": "other",
+      "author": "knrc",
+      "opened_at": "2026-12-17T00:34:13Z",
+      "closed_at": "2026-12-17T00:37:57Z",
+      "merged": true,
+      "approved_by": [],
+      "hands_off": false
+    }
+  ],
   "alphas": [],
   "runs": [],
   "nightly": [],
@@ -23,7 +36,7 @@
   "vulns": [],
   "watch": [],
   "snapshot": {
-    "at": "2026-12-17T00:03:44Z",
+    "at": "2026-12-17T00:38:52Z",
     "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.124",
     "behind": [
       {
@@ -1063,6 +1076,104 @@
         ]
       }
     ],
-    "open_prs": []
+    "open_prs": [],
+    "pins": [
+      {
+        "date": "2026-12-16T10:15:34Z",
+        "pin": "HI_GO_BUILDER",
+        "policy": "follow",
+        "state": "ok",
+        "pinned": "1.27.5",
+        "pinned_built": "2026-12-09T05:31:06Z",
+        "latest": "1.27.5",
+        "latest_built": "2026-12-15T23:43:18Z",
+        "take": "",
+        "problem": ""
+      },
+      {
+        "date": "2026-12-16T10:15:34Z",
+        "pin": "HI_CORE_RUNTIME",
+        "policy": "follow",
+        "state": "ok",
+        "pinned": "2.43",
+        "pinned_built": "2026-12-15T22:12:29Z",
+        "latest": "2.43",
+        "latest_built": "2026-12-15T22:12:29Z",
+        "take": "",
+        "problem": ""
+      },
+      {
+        "date": "2026-12-16T10:15:34Z",
+        "pin": "HI_NGINX",
+        "policy": "follow",
+        "state": "ok",
+        "pinned": "1.30.9",
+        "pinned_built": "2026-12-10T23:54:31Z",
+        "latest": "1.30.9",
+        "latest_built": "2026-12-15T23:59:15Z",
+        "take": "",
+        "problem": ""
+      },
+      {
+        "date": "2026-12-16T10:15:34Z",
+        "pin": "OPM",
+        "policy": "release",
+        "state": "ok",
+        "pinned": "v1.74.0",
+        "pinned_built": "",
+        "latest": "v1.74.0",
+        "latest_built": "",
+        "take": "",
+        "problem": ""
+      },
+      {
+        "date": "2026-12-16T10:15:34Z",
+        "pin": "KIND_NODE",
+        "policy": "none",
+        "state": "unwatched",
+        "pinned": "",
+        "pinned_built": "",
+        "latest": "",
+        "latest_built": "",
+        "take": "",
+        "problem": ""
+      },
+      {
+        "date": "2026-12-16T10:15:34Z",
+        "pin": "REGISTRY",
+        "policy": "none",
+        "state": "unwatched",
+        "pinned": "",
+        "pinned_built": "",
+        "latest": "",
+        "latest_built": "",
+        "take": "",
+        "problem": ""
+      },
+      {
+        "date": "2026-12-16T10:15:34Z",
+        "pin": "MICROSHIFT",
+        "policy": "minor",
+        "state": "ok",
+        "pinned": "5.0",
+        "pinned_built": "",
+        "latest": "5.0",
+        "latest_built": "",
+        "take": "",
+        "problem": ""
+      },
+      {
+        "date": "2026-12-16T10:15:34Z",
+        "pin": "Go",
+        "policy": "go",
+        "state": "ok",
+        "pinned": "1.27.5",
+        "pinned_built": "",
+        "latest": "1.27.5",
+        "latest_built": "",
+        "take": "",
+        "problem": ""
+      }
+    ]
   }
 }
