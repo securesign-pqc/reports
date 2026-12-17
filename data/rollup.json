@@ -2,8 +2,8 @@
   "schema": 1,
   "first": "2026-11-17",
   "last": "2026-12-17",
-  "last_collected_at": "2026-12-17T11:01:19Z",
-  "last_attempt_at": "2026-12-17T11:01:19Z",
+  "last_collected_at": "2026-12-17T12:01:46Z",
+  "last_attempt_at": "2026-12-17T12:01:46Z",
   "days": [
     {
       "date": "2026-11-17",
@@ -459,15 +459,15 @@
       "date": "2026-12-17",
       "status": "ok",
       "partial": true,
-      "run": "https://github.com/securesign-pqc/ci/actions/runs/50037263212",
+      "run": "https://github.com/securesign-pqc/ci/actions/runs/50047751950",
       "syncs": 2,
       "syncs_closed": 0,
       "upstream_commits": 5,
       "images": 7,
-      "alphas": 2,
+      "alphas": 4,
       "prs": 19,
       "hands_off": 17,
-      "runs": 55,
+      "runs": 59,
       "runs_failed": 0
     }
   ],
@@ -1940,6 +1940,52 @@
             "sync_to_image": null,
             "image_to_bump": 0.3,
             "bump_to_alpha": 0.21
+          }
+        }
+      ]
+    },
+    {
+      "csv": "secure-sign-pqc-operator.v0.1.0-alpha.127",
+      "at": "2026-12-17T11:09:50Z",
+      "operator_commit": "3afb68bba7d340ad11bf3e4a5b841c197142e66f",
+      "components": [
+        {
+          "repo": "rekor-tiles",
+          "commit": "4deaf5afc01a9526d6a211edf95cd4710990d83d",
+          "upstream": null,
+          "synced_at": null,
+          "image_at": "2026-12-17T10:26:28Z",
+          "bump_at": "2026-12-17T10:52:01Z",
+          "hours": {
+            "newest_to_alpha": null,
+            "oldest_to_alpha": null,
+            "upstream_to_sync": null,
+            "sync_to_image": null,
+            "image_to_bump": 0.43,
+            "bump_to_alpha": 0.3
+          }
+        }
+      ]
+    },
+    {
+      "csv": "secure-sign-pqc-operator.v0.1.0-alpha.128",
+      "at": "2026-12-17T11:22:43Z",
+      "operator_commit": "d1e24e25dd18619703599af386ff14a702aab519",
+      "components": [
+        {
+          "repo": "timestamp-authority",
+          "commit": "7eeca0f73015efdc3b30551dd7214a0d379a65ac",
+          "upstream": null,
+          "synced_at": null,
+          "image_at": "2026-12-17T10:26:36Z",
+          "bump_at": "2026-12-17T11:00:10Z",
+          "hours": {
+            "newest_to_alpha": null,
+            "oldest_to_alpha": null,
+            "upstream_to_sync": null,
+            "sync_to_image": null,
+            "image_to_bump": 0.56,
+            "bump_to_alpha": 0.38
           }
         }
       ]
@@ -6321,5 +6367,5 @@
       ]
     }
   ],
-  "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.126"
+  "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.128"
 }
