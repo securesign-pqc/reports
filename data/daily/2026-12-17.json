@@ -8,10 +8,10 @@
     "to": "2026-12-18T00:00:00Z"
   },
   "run": {
-    "id": "49943153418",
-    "url": "https://github.com/securesign-pqc/ci/actions/runs/49943153418",
-    "ci": "debb36a0342ec2981c8c561e9124f98b77304196",
-    "collected_at": "2026-12-17T00:38:52Z"
+    "id": "49946602715",
+    "url": "https://github.com/securesign-pqc/ci/actions/runs/49946602715",
+    "ci": "012841556de7894196782288c45c47bc92a5e737",
+    "collected_at": "2026-12-17T01:01:02Z"
   },
   "syncs": [],
   "images": [],
@@ -27,16 +27,75 @@
       "merged": true,
       "approved_by": [],
       "hands_off": false
+    },
+    {
+      "repo": "ci",
+      "pr": 90,
+      "title": "Record when a vulnerability fix can be taken to the minute, so the re…",
+      "kind": "other",
+      "author": "knrc",
+      "opened_at": "2026-12-17T00:54:32Z",
+      "closed_at": "2026-12-17T00:57:46Z",
+      "merged": true,
+      "approved_by": [],
+      "hands_off": false
     }
   ],
   "alphas": [],
-  "runs": [],
+  "runs": [
+    {
+      "repo": "ci",
+      "workflow": "sealhouse-sync",
+      "id": 49944282469,
+      "event": "workflow_dispatch",
+      "branch": "main",
+      "sha": "debb36a0342ec2981c8c561e9124f98b77304196",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-17T00:45:12Z",
+      "updated_at": "2026-12-17T00:45:38Z",
+      "url": "https://github.com/securesign-pqc/ci/actions/runs/49944282469",
+      "jobs": [
+        "sync"
+      ],
+      "steps": {
+        "sync / Set up job": "success",
+        "sync / Scripts": "success",
+        "sync / Finish green syncs": "success",
+        "sync / Hand off": "success",
+        "sync / Complete job": "success"
+      }
+    },
+    {
+      "repo": "ci",
+      "workflow": "sealhouse-bump-update",
+      "id": 49944286608,
+      "event": "workflow_dispatch",
+      "branch": "main",
+      "sha": "debb36a0342ec2981c8c561e9124f98b77304196",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-17T00:45:13Z",
+      "updated_at": "2026-12-17T00:45:33Z",
+      "url": "https://github.com/securesign-pqc/ci/actions/runs/49944286608",
+      "jobs": [
+        "update"
+      ],
+      "steps": {
+        "update / Set up job": "success",
+        "update / Scripts": "success",
+        "update / Merge bot PRs": "success",
+        "update / Update bump PRs": "success",
+        "update / Complete job": "success"
+      }
+    }
+  ],
   "nightly": [],
   "soak": [],
   "vulns": [],
   "watch": [],
   "snapshot": {
-    "at": "2026-12-17T00:38:52Z",
+    "at": "2026-12-17T01:01:02Z",
     "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.124",
     "behind": [
       {
