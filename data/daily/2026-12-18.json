@@ -8,10 +8,10 @@
     "to": "2026-12-19T00:00:00Z"
   },
   "run": {
-    "id": "50252789024",
-    "url": "https://github.com/securesign-pqc/ci/actions/runs/50252789024",
+    "id": "50261900052",
+    "url": "https://github.com/securesign-pqc/ci/actions/runs/50261900052",
     "ci": "8a08ea1e77ad5d8cff754e196d621761992c3089",
-    "collected_at": "2026-12-18T08:01:04Z"
+    "collected_at": "2026-12-18T09:01:22Z"
   },
   "syncs": [
     {
@@ -654,14 +654,200 @@
         "replaces / Removable": "success",
         "replaces / Complete job": "success"
       }
+    },
+    {
+      "repo": "ci",
+      "workflow": "sealhouse-nightly",
+      "id": 50259635123,
+      "event": "workflow_dispatch",
+      "branch": "main",
+      "sha": "8a08ea1e77ad5d8cff754e196d621761992c3089",
+      "status": "in_progress",
+      "conclusion": null,
+      "created_at": "2026-12-18T08:45:14Z",
+      "updated_at": "2026-12-18T08:46:04Z",
+      "url": "https://github.com/securesign-pqc/ci/actions/runs/50259635123"
     }
   ],
-  "nightly": [],
+  "nightly": [
+    {
+      "id": 50259635123,
+      "conclusion": null,
+      "created_at": "2026-12-18T08:45:14Z",
+      "url": "https://github.com/securesign-pqc/ci/actions/runs/50259635123",
+      "jobs": [
+        {
+          "name": "changes",
+          "conclusion": "success"
+        },
+        {
+          "name": "kind (1.33)",
+          "conclusion": "success"
+        },
+        {
+          "name": "kind (1.34)",
+          "conclusion": "success"
+        },
+        {
+          "name": "kind (1.35)",
+          "conclusion": "success"
+        },
+        {
+          "name": "microshift (4.20)",
+          "conclusion": "success"
+        },
+        {
+          "name": "microshift (4.21)",
+          "conclusion": "success"
+        },
+        {
+          "name": "microshift (4.22)",
+          "conclusion": "success"
+        },
+        {
+          "name": "microshift (5.0)",
+          "conclusion": "success"
+        },
+        {
+          "name": "rebuild (cosign)",
+          "conclusion": "success"
+        },
+        {
+          "name": "rebuild (dex)",
+          "conclusion": "success"
+        },
+        {
+          "name": "rebuild (fulcio)",
+          "conclusion": "success"
+        },
+        {
+          "name": "rebuild (rekor-tiles)",
+          "conclusion": "success"
+        },
+        {
+          "name": "rebuild (timestamp-authority)",
+          "conclusion": "success"
+        },
+        {
+          "name": "report",
+          "conclusion": "success"
+        },
+        {
+          "name": "soak",
+          "conclusion": null
+        },
+        {
+          "name": "vulns",
+          "conclusion": "success"
+        }
+      ]
+    }
+  ],
   "soak": [],
-  "vulns": [],
+  "vulns": [
+    {
+      "date": "2026-12-18T08:45:35Z",
+      "repo": "cosign",
+      "osv": "",
+      "module": "",
+      "version": "",
+      "fixed": "",
+      "due": ""
+    },
+    {
+      "date": "2026-12-18T08:45:35Z",
+      "repo": "dex",
+      "osv": "",
+      "module": "",
+      "version": "",
+      "fixed": "",
+      "due": ""
+    },
+    {
+      "date": "2026-12-18T08:45:35Z",
+      "repo": "fulcio",
+      "osv": "",
+      "module": "",
+      "version": "",
+      "fixed": "",
+      "due": ""
+    },
+    {
+      "date": "2026-12-18T08:45:35Z",
+      "repo": "go-oidc",
+      "osv": "",
+      "module": "",
+      "version": "",
+      "fixed": "",
+      "due": ""
+    },
+    {
+      "date": "2026-12-18T08:45:35Z",
+      "repo": "go-tuf",
+      "osv": "",
+      "module": "",
+      "version": "",
+      "fixed": "",
+      "due": ""
+    },
+    {
+      "date": "2026-12-18T08:45:35Z",
+      "repo": "protobuf-specs",
+      "osv": "",
+      "module": "",
+      "version": "",
+      "fixed": "",
+      "due": ""
+    },
+    {
+      "date": "2026-12-18T08:45:35Z",
+      "repo": "rekor-tiles",
+      "osv": "",
+      "module": "",
+      "version": "",
+      "fixed": "",
+      "due": ""
+    },
+    {
+      "date": "2026-12-18T08:45:35Z",
+      "repo": "sigstore",
+      "osv": "",
+      "module": "",
+      "version": "",
+      "fixed": "",
+      "due": ""
+    },
+    {
+      "date": "2026-12-18T08:45:35Z",
+      "repo": "sigstore-go",
+      "osv": "",
+      "module": "",
+      "version": "",
+      "fixed": "",
+      "due": ""
+    },
+    {
+      "date": "2026-12-18T08:45:35Z",
+      "repo": "timestamp-authority",
+      "osv": "",
+      "module": "",
+      "version": "",
+      "fixed": "",
+      "due": ""
+    },
+    {
+      "date": "2026-12-18T08:45:35Z",
+      "repo": "secure-sign-pqc-operator",
+      "osv": "",
+      "module": "",
+      "version": "",
+      "fixed": "",
+      "due": ""
+    }
+  ],
   "watch": [],
   "snapshot": {
-    "at": "2026-12-18T08:01:04Z",
+    "at": "2026-12-18T09:01:22Z",
     "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.132",
     "behind": [
       {
