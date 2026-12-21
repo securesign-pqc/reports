@@ -2,8 +2,8 @@
   "schema": 1,
   "first": "2026-11-17",
   "last": "2026-12-21",
-  "last_collected_at": "2026-12-21T16:02:15Z",
-  "last_attempt_at": "2026-12-21T16:02:15Z",
+  "last_collected_at": "2026-12-21T16:39:20Z",
+  "last_attempt_at": "2026-12-21T16:39:20Z",
   "days": [
     {
       "date": "2026-11-17",
@@ -508,15 +508,15 @@
       "date": "2026-12-21",
       "status": "ok",
       "partial": true,
-      "run": "https://github.com/securesign-pqc/ci/actions/runs/50840570637",
+      "run": "https://github.com/securesign-pqc/ci/actions/runs/50848183373",
       "syncs": 7,
       "syncs_closed": 0,
       "upstream_commits": 35,
       "images": 5,
-      "alphas": 2,
+      "alphas": 3,
       "prs": 22,
       "hands_off": 21,
-      "runs": 63,
+      "runs": 65,
       "runs_failed": 0
     }
   ],
@@ -2148,6 +2148,33 @@
           }
         }
       ]
+    },
+    {
+      "csv": "secure-sign-pqc-operator.v0.1.0-alpha.136",
+      "at": "2026-12-21T16:01:51Z",
+      "operator_commit": "abeec52d2893c97b176e5592ca98af8d7b2a8232",
+      "components": [
+        {
+          "repo": "timestamp-authority",
+          "commit": "a2163bc6731fb08d6d5257a03069ff02bc937bd8",
+          "upstream": {
+            "count": 2,
+            "newest_at": "2026-12-21T14:50:43Z",
+            "oldest_at": "2026-12-21T14:36:39Z"
+          },
+          "synced_at": "2026-12-21T15:09:39Z",
+          "image_at": "2026-12-21T15:13:00Z",
+          "bump_at": "2026-12-21T15:39:27Z",
+          "hours": {
+            "newest_to_alpha": 1.19,
+            "oldest_to_alpha": 1.42,
+            "upstream_to_sync": 0.32,
+            "sync_to_image": 0.06,
+            "image_to_bump": 0.44,
+            "bump_to_alpha": 0.37
+          }
+        }
+      ]
     }
   ],
   "incidents": [
@@ -3175,7 +3202,7 @@
     },
     {
       "date": "2026-12-21",
-      "conclusion": null,
+      "conclusion": "success",
       "url": "https://github.com/securesign-pqc/ci/actions/runs/50828804996",
       "jobs": {
         "changes": "success",
@@ -3191,8 +3218,9 @@
         "rebuild (fulcio)": "success",
         "rebuild (rekor-tiles)": "success",
         "rebuild (timestamp-authority)": "success",
-        "report": "failure",
-        "soak": null,
+        "record": "success",
+        "report": "success",
+        "soak": "success",
         "vulns": "success"
       }
     }
@@ -3506,6 +3534,16 @@
       "heap_mib": "13.2",
       "sys_mib": "30.3",
       "kills": "12",
+      "result": "pass"
+    },
+    {
+      "date": "2026-12-21T16:29:26Z",
+      "commit": "ae2b8ea69ce2",
+      "csv": "secure-sign-pqc-operator.v0.1.0-alpha.132",
+      "goroutines": "170",
+      "heap_mib": "12.2",
+      "sys_mib": "30.1",
+      "kills": "14",
       "result": "pass"
     }
   ],
@@ -5684,8 +5722,8 @@
     {
       "date": "2026-12-21",
       "repo": "timestamp-authority",
-      "behind": 0,
-      "age_hours": null
+      "behind": 1,
+      "age_hours": 0.39
     }
   ],
   "open_prs": [],
@@ -6498,5 +6536,5 @@
       ]
     }
   ],
-  "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.135"
+  "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.136"
 }
