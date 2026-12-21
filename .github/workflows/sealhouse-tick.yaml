@@ -20,5 +20,5 @@ jobs:
           DISPATCH_APP_ID: ${{ secrets.SEALHOUSE_DISPATCH_APP_ID }}
           DISPATCH_APP_KEY: ${{ secrets.SEALHOUSE_DISPATCH_APP_KEY }}
         run: |
-          git clone -q --depth 1 https://github.com/sealhouse/ci.git ci
+          git clone -q --depth 1 "https://github.com/${GITHUB_REPOSITORY_OWNER}/ci.git" ci
           ci/hack/timer-next.sh --start
