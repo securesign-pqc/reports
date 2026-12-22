@@ -2,8 +2,8 @@
   "schema": 1,
   "first": "2026-11-17",
   "last": "2026-12-22",
-  "last_collected_at": "2026-12-22T07:01:11Z",
-  "last_attempt_at": "2026-12-22T07:01:11Z",
+  "last_collected_at": "2026-12-22T08:01:28Z",
+  "last_attempt_at": "2026-12-22T08:01:28Z",
   "days": [
     {
       "date": "2026-11-17",
@@ -523,15 +523,15 @@
       "date": "2026-12-22",
       "status": "ok",
       "partial": true,
-      "run": "https://github.com/securesign-pqc/ci/actions/runs/50995681270",
+      "run": "https://github.com/securesign-pqc/ci/actions/runs/51005784280",
       "syncs": 3,
       "syncs_closed": 0,
       "upstream_commits": 14,
-      "images": 3,
-      "alphas": 1,
-      "prs": 4,
-      "hands_off": 4,
-      "runs": 20,
+      "images": 5,
+      "alphas": 2,
+      "prs": 9,
+      "hands_off": 9,
+      "runs": 34,
       "runs_failed": 0
     }
   ],
@@ -2217,6 +2217,12 @@
           }
         }
       ]
+    },
+    {
+      "csv": "secure-sign-pqc-operator.v0.1.0-alpha.138",
+      "at": "2026-12-22T07:56:47Z",
+      "operator_commit": "9cef9cc902a6076658ba7711b96fab34192a83d0",
+      "components": []
     }
   ],
   "incidents": [
@@ -5794,8 +5800,8 @@
     {
       "date": "2026-12-22",
       "repo": "go-tuf",
-      "behind": 0,
-      "age_hours": null
+      "behind": 1,
+      "age_hours": 0.72
     },
     {
       "date": "2026-12-22",
@@ -5828,7 +5834,16 @@
       "age_hours": null
     }
   ],
-  "open_prs": [],
+  "open_prs": [
+    {
+      "repo": "secure-sign-pqc-operator",
+      "pr": 153,
+      "title": "Bump the 2.0 rekor-v3 image to rekor-tiles rhtas/main caa68c898e44",
+      "author": "sealhouse-bot[bot]",
+      "opened_at": "2026-12-22T07:43:05Z",
+      "kind": "bump"
+    }
+  ],
   "carries": [
     {
       "repo": "cosign",
@@ -5887,6 +5902,13 @@
           "at": "2026-12-21T15:16:50Z",
           "label": "drop",
           "title": "Pin ci 09bb3ad72ec0",
+          "pr": null
+        },
+        {
+          "sha": "ba50d35128a8a2986787044246771f8f94efa0e6",
+          "at": "2026-12-22T07:42:47Z",
+          "label": "drop",
+          "title": "Replace modules as ci's replaces.lock asks",
           "pr": null
         }
       ]
@@ -6361,6 +6383,13 @@
           "label": "drop",
           "title": "Pin ci 09bb3ad72ec0",
           "pr": null
+        },
+        {
+          "sha": "caa68c898e446c3c90195c0f62ba9467f0500dda",
+          "at": "2026-12-22T07:39:34Z",
+          "label": "drop",
+          "title": "Replace modules as ci's replaces.lock asks",
+          "pr": null
         }
       ]
     },
@@ -6504,6 +6533,13 @@
           "label": "drop",
           "title": "Pin ci 09bb3ad72ec0",
           "pr": null
+        },
+        {
+          "sha": "febbc3d5090f1b83fc823a6e88a90a1f75ba80b7",
+          "at": "2026-12-22T07:39:42Z",
+          "label": "drop",
+          "title": "Replace modules as ci's replaces.lock asks",
+          "pr": null
         }
       ]
     },
@@ -6566,7 +6602,7 @@
     {
       "module": "github.com/sigstore/fulcio",
       "fork_module": "github.com/securesign-pqc/fulcio",
-      "version": "v1.10.3-rhtas.3",
+      "version": "v1.10.3-rhtas.4",
       "drop": "carry=56",
       "reason": "In-cluster issuer for Rekor's identity entries",
       "condition": {
@@ -6582,7 +6618,7 @@
           "files": [
             {
               "path": "go.mod",
-              "replaced": "github.com/securesign-pqc/fulcio v1.10.3-rhtas.3",
+              "replaced": "github.com/securesign-pqc/fulcio v1.10.3-rhtas.4",
               "state": "applied"
             }
           ]
@@ -6593,7 +6629,7 @@
           "files": [
             {
               "path": "go.mod",
-              "replaced": "github.com/securesign-pqc/fulcio v1.10.3-rhtas.3",
+              "replaced": "github.com/securesign-pqc/fulcio v1.10.3-rhtas.4",
               "state": "applied"
             }
           ]
@@ -6604,12 +6640,12 @@
           "files": [
             {
               "path": "examples/oci-image-verification/go.mod",
-              "replaced": "github.com/securesign-pqc/fulcio v1.10.3-rhtas.3",
+              "replaced": "github.com/securesign-pqc/fulcio v1.10.3-rhtas.4",
               "state": "applied"
             },
             {
               "path": "go.mod",
-              "replaced": "github.com/securesign-pqc/fulcio v1.10.3-rhtas.3",
+              "replaced": "github.com/securesign-pqc/fulcio v1.10.3-rhtas.4",
               "state": "applied"
             }
           ]
@@ -6617,5 +6653,5 @@
       ]
     }
   ],
-  "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.137"
+  "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.138"
 }
