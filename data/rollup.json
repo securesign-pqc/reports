@@ -2,8 +2,8 @@
   "schema": 1,
   "first": "2026-11-17",
   "last": "2026-12-22",
-  "last_collected_at": "2026-12-22T11:01:49Z",
-  "last_attempt_at": "2026-12-22T11:01:49Z",
+  "last_collected_at": "2026-12-22T12:02:23Z",
+  "last_attempt_at": "2026-12-22T12:02:23Z",
   "days": [
     {
       "date": "2026-11-17",
@@ -523,15 +523,15 @@
       "date": "2026-12-22",
       "status": "ok",
       "partial": true,
-      "run": "https://github.com/securesign-pqc/ci/actions/runs/51040389198",
+      "run": "https://github.com/securesign-pqc/ci/actions/runs/51051943224",
       "syncs": 3,
       "syncs_closed": 0,
       "upstream_commits": 14,
       "images": 10,
-      "alphas": 5,
-      "prs": 24,
-      "hands_off": 24,
-      "runs": 77,
+      "alphas": 7,
+      "prs": 25,
+      "hands_off": 25,
+      "runs": 83,
       "runs_failed": 0
     }
   ],
@@ -2272,6 +2272,52 @@
             "sync_to_image": null,
             "image_to_bump": 0.3,
             "bump_to_alpha": 0.22
+          }
+        }
+      ]
+    },
+    {
+      "csv": "secure-sign-pqc-operator.v0.1.0-alpha.142",
+      "at": "2026-12-22T11:10:10Z",
+      "operator_commit": "2c2decfa32e8aec2bc187c74b9f08023dd009a2a",
+      "components": [
+        {
+          "repo": "rekor-tiles",
+          "commit": "440b01eafd56f4e5482161bc8d22e6904e91fef1",
+          "upstream": null,
+          "synced_at": null,
+          "image_at": "2026-12-22T10:27:43Z",
+          "bump_at": "2026-12-22T10:53:16Z",
+          "hours": {
+            "newest_to_alpha": null,
+            "oldest_to_alpha": null,
+            "upstream_to_sync": null,
+            "sync_to_image": null,
+            "image_to_bump": 0.43,
+            "bump_to_alpha": 0.28
+          }
+        }
+      ]
+    },
+    {
+      "csv": "secure-sign-pqc-operator.v0.1.0-alpha.143",
+      "at": "2026-12-22T11:23:23Z",
+      "operator_commit": "866649fa9bc50d326930d41a70b128c74706cc86",
+      "components": [
+        {
+          "repo": "timestamp-authority",
+          "commit": "54d85c59bdbe98116994889d2e749121168f87cc",
+          "upstream": null,
+          "synced_at": null,
+          "image_at": "2026-12-22T10:28:01Z",
+          "bump_at": "2026-12-22T11:01:50Z",
+          "hours": {
+            "newest_to_alpha": null,
+            "oldest_to_alpha": null,
+            "upstream_to_sync": null,
+            "sync_to_image": null,
+            "image_to_bump": 0.56,
+            "bump_to_alpha": 0.36
           }
         }
       ]
@@ -5875,8 +5921,8 @@
     {
       "date": "2026-12-22",
       "repo": "dex",
-      "behind": 5,
-      "age_hours": 1.08
+      "behind": 8,
+      "age_hours": 2.09
     },
     {
       "date": "2026-12-22",
@@ -5894,7 +5940,7 @@
       "date": "2026-12-22",
       "repo": "go-tuf",
       "behind": 1,
-      "age_hours": 3.72
+      "age_hours": 4.73
     },
     {
       "date": "2026-12-22",
@@ -5918,7 +5964,7 @@
       "date": "2026-12-22",
       "repo": "sigstore-go",
       "behind": 1,
-      "age_hours": 1.37
+      "age_hours": 2.38
     },
     {
       "date": "2026-12-22",
@@ -5927,16 +5973,7 @@
       "age_hours": null
     }
   ],
-  "open_prs": [
-    {
-      "repo": "secure-sign-pqc-operator",
-      "pr": 157,
-      "title": "Bump the 2.0 tsa image to timestamp-authority rhtas/main 54d85c59bdbe",
-      "author": "sealhouse-bot[bot]",
-      "opened_at": "2026-12-22T10:28:49Z",
-      "kind": "bump"
-    }
-  ],
+  "open_prs": [],
   "carries": [
     {
       "repo": "cosign",
@@ -6816,5 +6853,5 @@
       ]
     }
   ],
-  "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.141"
+  "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.143"
 }
