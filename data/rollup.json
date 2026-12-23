@@ -2,8 +2,8 @@
   "schema": 1,
   "first": "2026-11-17",
   "last": "2026-12-23",
-  "last_collected_at": "2026-12-23T10:01:09Z",
-  "last_attempt_at": "2026-12-23T10:01:09Z",
+  "last_collected_at": "2026-12-23T11:01:57Z",
+  "last_attempt_at": "2026-12-23T11:01:57Z",
   "days": [
     {
       "date": "2026-11-17",
@@ -538,7 +538,7 @@
       "date": "2026-12-23",
       "status": "ok",
       "partial": true,
-      "run": "https://github.com/securesign-pqc/ci/actions/runs/51304067863",
+      "run": "https://github.com/securesign-pqc/ci/actions/runs/51315623006",
       "syncs": 4,
       "syncs_closed": 0,
       "upstream_commits": 18,
@@ -546,7 +546,7 @@
       "alphas": 1,
       "prs": 5,
       "hands_off": 5,
-      "runs": 22,
+      "runs": 23,
       "runs_failed": 0
     }
   ],
@@ -3438,7 +3438,7 @@
     },
     {
       "date": "2026-12-23",
-      "conclusion": null,
+      "conclusion": "success",
       "url": "https://github.com/securesign-pqc/ci/actions/runs/51289865170",
       "jobs": {
         "changes": "success",
@@ -3454,8 +3454,9 @@
         "rebuild (fulcio)": "success",
         "rebuild (rekor-tiles)": "success",
         "rebuild (timestamp-authority)": "success",
+        "record": "success",
         "report": "success",
-        "soak": null,
+        "soak": "success",
         "vulns": "success"
       }
     }
@@ -3790,6 +3791,16 @@
       "sys_mib": "30.2",
       "kills": "15",
       "result": "pass"
+    },
+    {
+      "date": "2026-12-23T10:11:17Z",
+      "commit": "73e51e7ec524",
+      "csv": "secure-sign-pqc-operator.v0.1.0-alpha.144",
+      "goroutines": "170.5",
+      "heap_mib": "13",
+      "sys_mib": "34.2",
+      "kills": "12",
+      "result": "pass"
     }
   ],
   "vulns": [
@@ -4027,19 +4038,19 @@
   ],
   "pins": [
     {
-      "date": "2026-12-22T10:15:44Z",
+      "date": "2026-12-23T10:15:46Z",
       "pin": "HI_GO_BUILDER",
       "policy": "follow",
       "state": "ok",
       "pinned": "1.27.5",
       "pinned_built": "2026-12-17T05:02:37Z",
       "latest": "1.27.5",
-      "latest_built": "2026-12-21T23:30:24Z",
+      "latest_built": "2026-12-22T17:34:58Z",
       "take": "",
       "problem": ""
     },
     {
-      "date": "2026-12-22T10:15:44Z",
+      "date": "2026-12-23T10:15:46Z",
       "pin": "HI_CORE_RUNTIME",
       "policy": "follow",
       "state": "ok",
@@ -4051,19 +4062,19 @@
       "problem": ""
     },
     {
-      "date": "2026-12-22T10:15:44Z",
+      "date": "2026-12-23T10:15:46Z",
       "pin": "HI_NGINX",
       "policy": "follow",
       "state": "ok",
       "pinned": "1.30.9",
       "pinned_built": "2026-12-21T23:26:23Z",
       "latest": "1.30.9",
-      "latest_built": "2026-12-21T23:26:23Z",
+      "latest_built": "2026-12-22T17:00:37Z",
       "take": "",
       "problem": ""
     },
     {
-      "date": "2026-12-22T10:15:44Z",
+      "date": "2026-12-23T10:15:46Z",
       "pin": "OPM",
       "policy": "release",
       "state": "ok",
@@ -4075,7 +4086,7 @@
       "problem": ""
     },
     {
-      "date": "2026-12-22T10:15:44Z",
+      "date": "2026-12-23T10:15:46Z",
       "pin": "KIND_NODE",
       "policy": "none",
       "state": "unwatched",
@@ -4087,7 +4098,7 @@
       "problem": ""
     },
     {
-      "date": "2026-12-22T10:15:44Z",
+      "date": "2026-12-23T10:15:46Z",
       "pin": "REGISTRY",
       "policy": "none",
       "state": "unwatched",
@@ -4099,7 +4110,7 @@
       "problem": ""
     },
     {
-      "date": "2026-12-22T10:15:44Z",
+      "date": "2026-12-23T10:15:46Z",
       "pin": "MICROSHIFT",
       "policy": "minor",
       "state": "ok",
@@ -4111,7 +4122,7 @@
       "problem": ""
     },
     {
-      "date": "2026-12-22T10:15:44Z",
+      "date": "2026-12-23T10:15:46Z",
       "pin": "Go",
       "policy": "go",
       "state": "ok",
@@ -6053,8 +6064,8 @@
     {
       "date": "2026-12-23",
       "repo": "dex",
-      "behind": 6,
-      "age_hours": 3.22
+      "behind": 7,
+      "age_hours": 4.23
     },
     {
       "date": "2026-12-23",
@@ -6096,7 +6107,7 @@
       "date": "2026-12-23",
       "repo": "sigstore-go",
       "behind": 1,
-      "age_hours": 3.15
+      "age_hours": 4.17
     },
     {
       "date": "2026-12-23",
