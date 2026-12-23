@@ -2,8 +2,8 @@
   "schema": 1,
   "first": "2026-11-17",
   "last": "2026-12-23",
-  "last_collected_at": "2026-12-23T11:01:57Z",
-  "last_attempt_at": "2026-12-23T11:01:57Z",
+  "last_collected_at": "2026-12-23T13:01:08Z",
+  "last_attempt_at": "2026-12-23T13:01:08Z",
   "days": [
     {
       "date": "2026-11-17",
@@ -538,7 +538,7 @@
       "date": "2026-12-23",
       "status": "ok",
       "partial": true,
-      "run": "https://github.com/securesign-pqc/ci/actions/runs/51315623006",
+      "run": "https://github.com/securesign-pqc/ci/actions/runs/51338331973",
       "syncs": 4,
       "syncs_closed": 0,
       "upstream_commits": 18,
@@ -546,7 +546,7 @@
       "alphas": 1,
       "prs": 5,
       "hands_off": 5,
-      "runs": 23,
+      "runs": 25,
       "runs_failed": 0
     }
   ],
@@ -6065,7 +6065,7 @@
       "date": "2026-12-23",
       "repo": "dex",
       "behind": 7,
-      "age_hours": 4.23
+      "age_hours": 6.22
     },
     {
       "date": "2026-12-23",
@@ -6107,7 +6107,7 @@
       "date": "2026-12-23",
       "repo": "sigstore-go",
       "behind": 1,
-      "age_hours": 4.17
+      "age_hours": 6.15
     },
     {
       "date": "2026-12-23",
