@@ -8,10 +8,10 @@
     "to": "2026-12-25T00:00:00Z"
   },
   "run": {
-    "id": "51541076128",
-    "url": "https://github.com/securesign-pqc/ci/actions/runs/51541076128",
+    "id": "51550872333",
+    "url": "https://github.com/securesign-pqc/ci/actions/runs/51550872333",
     "ci": "fec4038ac4c4007d83153bee2f848512476de7a5",
-    "collected_at": "2026-12-24T08:01:25Z"
+    "collected_at": "2026-12-24T09:01:10Z"
   },
   "syncs": [
     {
@@ -540,14 +540,218 @@
         "replaces / Removable": "success",
         "replaces / Complete job": "success"
       }
+    },
+    {
+      "repo": "ci",
+      "workflow": "sealhouse-nightly",
+      "id": 51548456840,
+      "event": "workflow_dispatch",
+      "branch": "main",
+      "sha": "fec4038ac4c4007d83153bee2f848512476de7a5",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-24T08:45:12Z",
+      "updated_at": "2026-12-24T08:48:23Z",
+      "url": "https://github.com/securesign-pqc/ci/actions/runs/51548456840",
+      "jobs": [
+        "changes",
+        "kind",
+        "microshift",
+        "rebuild (dex)",
+        "rebuild (rekor-tiles)",
+        "record",
+        "report",
+        "soak",
+        "vulns"
+      ],
+      "steps": {
+        "vulns / Set up job": "success",
+        "vulns / Scripts": "success",
+        "vulns / Toolchain": "success",
+        "vulns / Scan": "success",
+        "vulns / Record": "success",
+        "vulns / Fix": "success",
+        "vulns / Complete job": "success",
+        "changes / Set up job": "success",
+        "changes / Scripts": "success",
+        "changes / Toolchain": "success",
+        "changes / Inputs": "success",
+        "changes / Plan": "success",
+        "changes / Complete job": "success",
+        "report / Set up job": "success",
+        "report / Scripts": "success",
+        "report / Fresh": "success",
+        "report / Complete job": "success",
+        "rebuild (rekor-tiles) / Set up job": "success",
+        "rebuild (rekor-tiles) / Scripts": "success",
+        "rebuild (rekor-tiles) / Toolchain": "success",
+        "rebuild (rekor-tiles) / Registry": "success",
+        "rebuild (rekor-tiles) / Rebuild": "success",
+        "rebuild (rekor-tiles) / Complete job": "success",
+        "rebuild (dex) / Set up job": "success",
+        "rebuild (dex) / Scripts": "success",
+        "rebuild (dex) / Toolchain": "success",
+        "rebuild (dex) / Registry": "success",
+        "rebuild (dex) / Rebuild": "success",
+        "rebuild (dex) / Complete job": "success",
+        "record / Set up job": "success",
+        "record / Scripts": "success",
+        "record / Record": "success",
+        "record / Complete job": "success"
+      }
     }
   ],
-  "nightly": [],
+  "nightly": [
+    {
+      "id": 51548456840,
+      "conclusion": "success",
+      "created_at": "2026-12-24T08:45:12Z",
+      "url": "https://github.com/securesign-pqc/ci/actions/runs/51548456840",
+      "jobs": [
+        {
+          "name": "changes",
+          "conclusion": "success"
+        },
+        {
+          "name": "kind",
+          "conclusion": "skipped"
+        },
+        {
+          "name": "microshift",
+          "conclusion": "skipped"
+        },
+        {
+          "name": "rebuild (dex)",
+          "conclusion": "success"
+        },
+        {
+          "name": "rebuild (rekor-tiles)",
+          "conclusion": "success"
+        },
+        {
+          "name": "record",
+          "conclusion": "success"
+        },
+        {
+          "name": "report",
+          "conclusion": "success"
+        },
+        {
+          "name": "soak",
+          "conclusion": "skipped"
+        },
+        {
+          "name": "vulns",
+          "conclusion": "success"
+        }
+      ]
+    }
+  ],
   "soak": [],
-  "vulns": [],
+  "vulns": [
+    {
+      "date": "2026-12-24T08:45:41Z",
+      "repo": "cosign",
+      "osv": "",
+      "module": "",
+      "version": "",
+      "fixed": "",
+      "due": ""
+    },
+    {
+      "date": "2026-12-24T08:45:41Z",
+      "repo": "dex",
+      "osv": "",
+      "module": "",
+      "version": "",
+      "fixed": "",
+      "due": ""
+    },
+    {
+      "date": "2026-12-24T08:45:41Z",
+      "repo": "fulcio",
+      "osv": "",
+      "module": "",
+      "version": "",
+      "fixed": "",
+      "due": ""
+    },
+    {
+      "date": "2026-12-24T08:45:41Z",
+      "repo": "go-oidc",
+      "osv": "",
+      "module": "",
+      "version": "",
+      "fixed": "",
+      "due": ""
+    },
+    {
+      "date": "2026-12-24T08:45:41Z",
+      "repo": "go-tuf",
+      "osv": "",
+      "module": "",
+      "version": "",
+      "fixed": "",
+      "due": ""
+    },
+    {
+      "date": "2026-12-24T08:45:41Z",
+      "repo": "protobuf-specs",
+      "osv": "",
+      "module": "",
+      "version": "",
+      "fixed": "",
+      "due": ""
+    },
+    {
+      "date": "2026-12-24T08:45:41Z",
+      "repo": "rekor-tiles",
+      "osv": "",
+      "module": "",
+      "version": "",
+      "fixed": "",
+      "due": ""
+    },
+    {
+      "date": "2026-12-24T08:45:41Z",
+      "repo": "sigstore",
+      "osv": "",
+      "module": "",
+      "version": "",
+      "fixed": "",
+      "due": ""
+    },
+    {
+      "date": "2026-12-24T08:45:41Z",
+      "repo": "sigstore-go",
+      "osv": "",
+      "module": "",
+      "version": "",
+      "fixed": "",
+      "due": ""
+    },
+    {
+      "date": "2026-12-24T08:45:41Z",
+      "repo": "timestamp-authority",
+      "osv": "",
+      "module": "",
+      "version": "",
+      "fixed": "",
+      "due": ""
+    },
+    {
+      "date": "2026-12-24T08:45:41Z",
+      "repo": "secure-sign-pqc-operator",
+      "osv": "",
+      "module": "",
+      "version": "",
+      "fixed": "",
+      "due": ""
+    }
+  ],
   "watch": [],
   "snapshot": {
-    "at": "2026-12-24T08:01:25Z",
+    "at": "2026-12-24T09:01:10Z",
     "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.144",
     "behind": [
       {
@@ -557,7 +761,7 @@
       },
       {
         "repo": "dex",
-        "behind": 1,
+        "behind": 3,
         "oldest_at": "2026-12-24T07:15:00Z"
       },
       {
