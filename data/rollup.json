@@ -2,8 +2,8 @@
   "schema": 1,
   "first": "2026-11-17",
   "last": "2026-12-25",
-  "last_collected_at": "2026-12-25T10:01:16Z",
-  "last_attempt_at": "2026-12-25T10:01:16Z",
+  "last_collected_at": "2026-12-25T11:01:24Z",
+  "last_attempt_at": "2026-12-25T11:01:24Z",
   "days": [
     {
       "date": "2026-11-17",
@@ -568,7 +568,7 @@
       "date": "2026-12-25",
       "status": "ok",
       "partial": true,
-      "run": "https://github.com/securesign-pqc/ci/actions/runs/51766985597",
+      "run": "https://github.com/securesign-pqc/ci/actions/runs/51774377104",
       "syncs": 2,
       "syncs_closed": 0,
       "upstream_commits": 27,
@@ -576,7 +576,7 @@
       "alphas": 0,
       "prs": 2,
       "hands_off": 2,
-      "runs": 13,
+      "runs": 14,
       "runs_failed": 0
     }
   ],
@@ -4113,7 +4113,7 @@
   ],
   "pins": [
     {
-      "date": "2026-12-24T10:15:46Z",
+      "date": "2026-12-25T10:15:51Z",
       "pin": "HI_GO_BUILDER",
       "policy": "follow",
       "state": "ok",
@@ -4125,7 +4125,7 @@
       "problem": ""
     },
     {
-      "date": "2026-12-24T10:15:46Z",
+      "date": "2026-12-25T10:15:51Z",
       "pin": "HI_CORE_RUNTIME",
       "policy": "follow",
       "state": "ok",
@@ -4137,7 +4137,7 @@
       "problem": ""
     },
     {
-      "date": "2026-12-24T10:15:46Z",
+      "date": "2026-12-25T10:15:51Z",
       "pin": "HI_NGINX",
       "policy": "follow",
       "state": "ok",
@@ -4149,7 +4149,7 @@
       "problem": ""
     },
     {
-      "date": "2026-12-24T10:15:46Z",
+      "date": "2026-12-25T10:15:51Z",
       "pin": "OPM",
       "policy": "release",
       "state": "ok",
@@ -4161,7 +4161,7 @@
       "problem": ""
     },
     {
-      "date": "2026-12-24T10:15:46Z",
+      "date": "2026-12-25T10:15:51Z",
       "pin": "KIND_NODE",
       "policy": "none",
       "state": "unwatched",
@@ -4173,7 +4173,7 @@
       "problem": ""
     },
     {
-      "date": "2026-12-24T10:15:46Z",
+      "date": "2026-12-25T10:15:51Z",
       "pin": "REGISTRY",
       "policy": "none",
       "state": "unwatched",
@@ -4185,7 +4185,7 @@
       "problem": ""
     },
     {
-      "date": "2026-12-24T10:15:46Z",
+      "date": "2026-12-25T10:15:51Z",
       "pin": "MICROSHIFT",
       "policy": "minor",
       "state": "ok",
@@ -4197,7 +4197,7 @@
       "problem": ""
     },
     {
-      "date": "2026-12-24T10:15:46Z",
+      "date": "2026-12-25T10:15:51Z",
       "pin": "Go",
       "policy": "go",
       "state": "ok",
@@ -6259,8 +6259,8 @@
     {
       "date": "2026-12-25",
       "repo": "dex",
-      "behind": 9,
-      "age_hours": 2.35
+      "behind": 12,
+      "age_hours": 3.36
     },
     {
       "date": "2026-12-25",
