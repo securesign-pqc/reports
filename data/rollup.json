@@ -2,8 +2,8 @@
   "schema": 1,
   "first": "2026-11-17",
   "last": "2026-12-27",
-  "last_collected_at": "2026-12-27T08:01:10Z",
-  "last_attempt_at": "2026-12-27T08:01:10Z",
+  "last_collected_at": "2026-12-27T09:01:22Z",
+  "last_attempt_at": "2026-12-27T09:01:22Z",
   "days": [
     {
       "date": "2026-11-17",
@@ -598,7 +598,7 @@
       "date": "2026-12-27",
       "status": "ok",
       "partial": true,
-      "run": "https://github.com/securesign-pqc/ci/actions/runs/52078409818",
+      "run": "https://github.com/securesign-pqc/ci/actions/runs/52084926199",
       "syncs": 1,
       "syncs_closed": 0,
       "upstream_commits": 3,
@@ -606,7 +606,7 @@
       "alphas": 0,
       "prs": 1,
       "hands_off": 1,
-      "runs": 10,
+      "runs": 11,
       "runs_failed": 0
     }
   ],
@@ -3565,6 +3565,21 @@
         "soak": "skipped",
         "vulns": "success"
       }
+    },
+    {
+      "date": "2026-12-27",
+      "conclusion": "success",
+      "url": "https://github.com/securesign-pqc/ci/actions/runs/52083325454",
+      "jobs": {
+        "changes": "success",
+        "kind": "skipped",
+        "microshift": "skipped",
+        "rebuild (dex)": "success",
+        "record": "success",
+        "report": "success",
+        "soak": "skipped",
+        "vulns": "success"
+      }
     }
   ],
   "soak": [
@@ -4157,6 +4172,13 @@
     },
     {
       "date": "2026-12-26",
+      "fix": 0,
+      "baking": 0,
+      "nofix": 0,
+      "repos": 11
+    },
+    {
+      "date": "2026-12-27",
       "fix": 0,
       "baking": 0,
       "nofix": 0,
