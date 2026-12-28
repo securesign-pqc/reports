@@ -2,8 +2,8 @@
   "schema": 1,
   "first": "2026-11-17",
   "last": "2026-12-28",
-  "last_collected_at": "2026-12-28T19:02:22Z",
-  "last_attempt_at": "2026-12-28T19:02:22Z",
+  "last_collected_at": "2026-12-28T21:01:29Z",
+  "last_attempt_at": "2026-12-28T21:01:29Z",
   "days": [
     {
       "date": "2026-11-17",
@@ -613,7 +613,7 @@
       "date": "2026-12-28",
       "status": "ok",
       "partial": true,
-      "run": "https://github.com/securesign-pqc/ci/actions/runs/52363789583",
+      "run": "https://github.com/securesign-pqc/ci/actions/runs/52384516946",
       "syncs": 1,
       "syncs_closed": 0,
       "upstream_commits": 2,
@@ -6606,14 +6606,14 @@
     {
       "date": "2026-12-28",
       "repo": "cosign",
-      "behind": 0,
-      "age_hours": null
+      "behind": 4,
+      "age_hours": 0.54
     },
     {
       "date": "2026-12-28",
       "repo": "dex",
       "behind": 11,
-      "age_hours": 11.52
+      "age_hours": 13.5
     },
     {
       "date": "2026-12-28",
@@ -6642,8 +6642,8 @@
     {
       "date": "2026-12-28",
       "repo": "rekor-tiles",
-      "behind": 4,
-      "age_hours": 11.05
+      "behind": 5,
+      "age_hours": 13.04
     },
     {
       "date": "2026-12-28",
