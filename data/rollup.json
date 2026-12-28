@@ -2,8 +2,8 @@
   "schema": 1,
   "first": "2026-11-17",
   "last": "2026-12-28",
-  "last_collected_at": "2026-12-28T11:01:22Z",
-  "last_attempt_at": "2026-12-28T11:01:22Z",
+  "last_collected_at": "2026-12-28T12:02:06Z",
+  "last_attempt_at": "2026-12-28T12:02:06Z",
   "days": [
     {
       "date": "2026-11-17",
@@ -613,15 +613,15 @@
       "date": "2026-12-28",
       "status": "ok",
       "partial": true,
-      "run": "https://github.com/securesign-pqc/ci/actions/runs/52280922629",
+      "run": "https://github.com/securesign-pqc/ci/actions/runs/52290410376",
       "syncs": 1,
       "syncs_closed": 0,
       "upstream_commits": 2,
       "images": 5,
-      "alphas": 1,
+      "alphas": 3,
       "prs": 15,
       "hands_off": 15,
-      "runs": 45,
+      "runs": 49,
       "runs_failed": 1
     }
   ],
@@ -2444,6 +2444,52 @@
       "at": "2026-12-28T10:45:40Z",
       "operator_commit": "d02794687c4516b38047edff735b7a51ee5684b7",
       "components": []
+    },
+    {
+      "csv": "secure-sign-pqc-operator.v0.1.0-alpha.146",
+      "at": "2026-12-28T11:02:14Z",
+      "operator_commit": "6f5869d0b95d446b4879a3a0a2c785cd013e3289",
+      "components": [
+        {
+          "repo": "fulcio",
+          "commit": "aad859ec9b1eef5789db6396c9b55f4b9f94952c",
+          "upstream": null,
+          "synced_at": null,
+          "image_at": "2026-12-28T10:27:04Z",
+          "bump_at": "2026-12-28T10:49:17Z",
+          "hours": {
+            "newest_to_alpha": null,
+            "oldest_to_alpha": null,
+            "upstream_to_sync": null,
+            "sync_to_image": null,
+            "image_to_bump": 0.37,
+            "bump_to_alpha": 0.22
+          }
+        }
+      ]
+    },
+    {
+      "csv": "secure-sign-pqc-operator.v0.1.0-alpha.147",
+      "at": "2026-12-28T11:16:05Z",
+      "operator_commit": "ba074bded1f977c7185fb626ecbcda3694a9d2e2",
+      "components": [
+        {
+          "repo": "timestamp-authority",
+          "commit": "7f1cd9e7e40c19b2ae7438b74bf5bcac66112239",
+          "upstream": null,
+          "synced_at": null,
+          "image_at": "2026-12-28T10:28:06Z",
+          "bump_at": "2026-12-28T10:57:37Z",
+          "hours": {
+            "newest_to_alpha": null,
+            "oldest_to_alpha": null,
+            "upstream_to_sync": null,
+            "sync_to_image": null,
+            "image_to_bump": 0.49,
+            "bump_to_alpha": 0.31
+          }
+        }
+      ]
     }
   ],
   "incidents": [
@@ -6567,7 +6613,7 @@
       "date": "2026-12-28",
       "repo": "dex",
       "behind": 4,
-      "age_hours": 3.5
+      "age_hours": 4.51
     },
     {
       "date": "2026-12-28",
@@ -6597,7 +6643,7 @@
       "date": "2026-12-28",
       "repo": "rekor-tiles",
       "behind": 4,
-      "age_hours": 3.04
+      "age_hours": 4.05
     },
     {
       "date": "2026-12-28",
@@ -7444,5 +7490,5 @@
       ]
     }
   ],
-  "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.145"
+  "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.147"
 }
