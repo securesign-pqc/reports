@@ -8,22 +8,69 @@
     "to": "2026-12-29T00:00:00Z"
   },
   "run": {
-    "id": "52191699185",
-    "url": "https://github.com/securesign-pqc/ci/actions/runs/52191699185",
+    "id": "52198982946",
+    "url": "https://github.com/securesign-pqc/ci/actions/runs/52198982946",
     "ci": "fec4038ac4c4007d83153bee2f848512476de7a5",
-    "collected_at": "2026-12-28T00:01:23Z"
+    "collected_at": "2026-12-28T01:01:18Z"
   },
   "syncs": [],
   "images": [],
   "prs": [],
   "alphas": [],
-  "runs": [],
+  "runs": [
+    {
+      "repo": "ci",
+      "workflow": "sealhouse-sync",
+      "id": 52197178740,
+      "event": "workflow_dispatch",
+      "branch": "main",
+      "sha": "fec4038ac4c4007d83153bee2f848512476de7a5",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-28T00:45:10Z",
+      "updated_at": "2026-12-28T00:45:37Z",
+      "url": "https://github.com/securesign-pqc/ci/actions/runs/52197178740",
+      "jobs": [
+        "sync"
+      ],
+      "steps": {
+        "sync / Set up job": "success",
+        "sync / Scripts": "success",
+        "sync / Finish green syncs": "success",
+        "sync / Hand off": "success",
+        "sync / Complete job": "success"
+      }
+    },
+    {
+      "repo": "ci",
+      "workflow": "sealhouse-bump-update",
+      "id": 52197182286,
+      "event": "workflow_dispatch",
+      "branch": "main",
+      "sha": "fec4038ac4c4007d83153bee2f848512476de7a5",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-28T00:45:12Z",
+      "updated_at": "2026-12-28T00:45:34Z",
+      "url": "https://github.com/securesign-pqc/ci/actions/runs/52197182286",
+      "jobs": [
+        "update"
+      ],
+      "steps": {
+        "update / Set up job": "success",
+        "update / Scripts": "success",
+        "update / Merge bot PRs": "success",
+        "update / Update bump PRs": "success",
+        "update / Complete job": "success"
+      }
+    }
+  ],
   "nightly": [],
   "soak": [],
   "vulns": [],
   "watch": [],
   "snapshot": {
-    "at": "2026-12-28T00:01:23Z",
+    "at": "2026-12-28T01:01:18Z",
     "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.144",
     "behind": [
       {
