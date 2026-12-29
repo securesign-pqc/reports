@@ -2,8 +2,8 @@
   "schema": 1,
   "first": "2026-11-17",
   "last": "2026-12-29",
-  "last_collected_at": "2026-12-29T10:02:04Z",
-  "last_attempt_at": "2026-12-29T10:02:04Z",
+  "last_collected_at": "2026-12-29T11:01:25Z",
+  "last_attempt_at": "2026-12-29T11:01:25Z",
   "days": [
     {
       "date": "2026-11-17",
@@ -628,7 +628,7 @@
       "date": "2026-12-29",
       "status": "ok",
       "partial": true,
-      "run": "https://github.com/securesign-pqc/ci/actions/runs/52496435469",
+      "run": "https://github.com/securesign-pqc/ci/actions/runs/52506217726",
       "syncs": 3,
       "syncs_closed": 0,
       "upstream_commits": 20,
@@ -636,7 +636,7 @@
       "alphas": 6,
       "prs": 12,
       "hands_off": 10,
-      "runs": 50,
+      "runs": 51,
       "runs_failed": 0
     }
   ],
@@ -3802,7 +3802,7 @@
     },
     {
       "date": "2026-12-29",
-      "conclusion": null,
+      "conclusion": "success",
       "url": "https://github.com/securesign-pqc/ci/actions/runs/52484420754",
       "jobs": {
         "changes": "success",
@@ -3818,8 +3818,9 @@
         "rebuild (fulcio)": "success",
         "rebuild (rekor-tiles)": "success",
         "rebuild (timestamp-authority)": "success",
+        "record": "success",
         "report": "success",
-        "soak": null,
+        "soak": "success",
         "vulns": "success"
       }
     }
@@ -4164,6 +4165,16 @@
       "sys_mib": "34.2",
       "kills": "12",
       "result": "pass"
+    },
+    {
+      "date": "2026-12-29T10:11:28Z",
+      "commit": "117f3e237bd5",
+      "csv": "secure-sign-pqc-operator.v0.1.0-alpha.153",
+      "goroutines": "170.5",
+      "heap_mib": "13.1",
+      "sys_mib": "34.3",
+      "kills": "14",
+      "result": "pass"
     }
   ],
   "vulns": [
@@ -4443,7 +4454,7 @@
   ],
   "pins": [
     {
-      "date": "2026-12-28T10:15:35Z",
+      "date": "2026-12-29T10:15:47Z",
       "pin": "HI_GO_BUILDER",
       "policy": "follow",
       "state": "ok",
@@ -4455,7 +4466,7 @@
       "problem": ""
     },
     {
-      "date": "2026-12-28T10:15:35Z",
+      "date": "2026-12-29T10:15:47Z",
       "pin": "HI_CORE_RUNTIME",
       "policy": "follow",
       "state": "ok",
@@ -4467,7 +4478,7 @@
       "problem": ""
     },
     {
-      "date": "2026-12-28T10:15:35Z",
+      "date": "2026-12-29T10:15:47Z",
       "pin": "HI_NGINX",
       "policy": "follow",
       "state": "ok",
@@ -4479,7 +4490,7 @@
       "problem": ""
     },
     {
-      "date": "2026-12-28T10:15:35Z",
+      "date": "2026-12-29T10:15:47Z",
       "pin": "OPM",
       "policy": "release",
       "state": "ok",
@@ -4491,7 +4502,7 @@
       "problem": ""
     },
     {
-      "date": "2026-12-28T10:15:35Z",
+      "date": "2026-12-29T10:15:47Z",
       "pin": "KIND_NODE",
       "policy": "none",
       "state": "unwatched",
@@ -4503,7 +4514,7 @@
       "problem": ""
     },
     {
-      "date": "2026-12-28T10:15:35Z",
+      "date": "2026-12-29T10:15:47Z",
       "pin": "REGISTRY",
       "policy": "none",
       "state": "unwatched",
@@ -4515,7 +4526,7 @@
       "problem": ""
     },
     {
-      "date": "2026-12-28T10:15:35Z",
+      "date": "2026-12-29T10:15:47Z",
       "pin": "MICROSHIFT",
       "policy": "minor",
       "state": "ok",
@@ -4527,7 +4538,7 @@
       "problem": ""
     },
     {
-      "date": "2026-12-28T10:15:35Z",
+      "date": "2026-12-29T10:15:47Z",
       "pin": "Go",
       "policy": "go",
       "state": "ok",
@@ -6829,8 +6840,8 @@
     {
       "date": "2026-12-29",
       "repo": "dex",
-      "behind": 6,
-      "age_hours": 3.18
+      "behind": 8,
+      "age_hours": 4.17
     },
     {
       "date": "2026-12-29",
