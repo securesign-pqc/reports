@@ -8,10 +8,10 @@
     "to": "2026-12-30T00:00:00Z"
   },
   "run": {
-    "id": "52525899329",
-    "url": "https://github.com/securesign-pqc/ci/actions/runs/52525899329",
-    "ci": "dd8b087030498dad8e259c9d4a10bdbd463fcdb3",
-    "collected_at": "2026-12-29T13:01:57Z"
+    "id": "52535600514",
+    "url": "https://github.com/securesign-pqc/ci/actions/runs/52535600514",
+    "ci": "8ea32caaa498c65a95e2b4e75a11def6720b5525",
+    "collected_at": "2026-12-29T13:57:55Z"
   },
   "syncs": [
     {
@@ -121,6 +121,18 @@
       "merged": true,
       "approved_by": [],
       "hands_off": true
+    },
+    {
+      "repo": "ci",
+      "pr": 101,
+      "title": "Leave a fork's own in-repo path replaces out of the report's replaces…",
+      "kind": "other",
+      "author": "knrc",
+      "opened_at": "2026-12-29T13:50:32Z",
+      "closed_at": "2026-12-29T13:54:54Z",
+      "merged": true,
+      "approved_by": [],
+      "hands_off": false
     },
     {
       "repo": "cosign",
@@ -2491,7 +2503,7 @@
     }
   ],
   "snapshot": {
-    "at": "2026-12-29T13:01:57Z",
+    "at": "2026-12-29T13:57:55Z",
     "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.153",
     "behind": [
       {
@@ -3416,17 +3428,6 @@
                 "path": "go.mod",
                 "replaced": "github.com/securesign-pqc/sigstore-go v1.4.3-rhtas.1",
                 "state": "applied"
-              }
-            ]
-          },
-          {
-            "repo": "sigstore-go",
-            "state": "other",
-            "files": [
-              {
-                "path": "examples/oci-image-verification/go.mod",
-                "replaced": "../../",
-                "state": "other"
               }
             ]
           }
