@@ -2,8 +2,8 @@
   "schema": 1,
   "first": "2026-11-17",
   "last": "2026-12-29",
-  "last_collected_at": "2026-12-29T00:03:12Z",
-  "last_attempt_at": "2026-12-29T00:03:12Z",
+  "last_collected_at": "2026-12-29T01:01:31Z",
+  "last_attempt_at": "2026-12-29T01:01:31Z",
   "days": [
     {
       "date": "2026-11-17",
@@ -628,15 +628,15 @@
       "date": "2026-12-29",
       "status": "ok",
       "partial": true,
-      "run": "https://github.com/securesign-pqc/ci/actions/runs/52413100379",
+      "run": "https://github.com/securesign-pqc/ci/actions/runs/52421461952",
       "syncs": 0,
       "syncs_closed": 0,
       "upstream_commits": 0,
       "images": 0,
-      "alphas": 1,
-      "prs": 1,
-      "hands_off": 1,
-      "runs": 4,
+      "alphas": 3,
+      "prs": 3,
+      "hands_off": 2,
+      "runs": 13,
       "runs_failed": 0
     }
   ],
@@ -2511,6 +2511,52 @@
       "at": "2026-12-29T00:01:27Z",
       "operator_commit": "7fa68c857cc90a617abe75a992fbdca92095013c",
       "components": []
+    },
+    {
+      "csv": "secure-sign-pqc-operator.v0.1.0-alpha.149",
+      "at": "2026-12-29T00:14:57Z",
+      "operator_commit": "61c4546712957fbce06df99b693764acfd93a3bd",
+      "components": [
+        {
+          "repo": "fulcio",
+          "commit": "5f1c7fcb4322102ead6c02714616e006d7285b2d",
+          "upstream": null,
+          "synced_at": null,
+          "image_at": "2026-12-28T23:43:05Z",
+          "bump_at": "2026-12-29T00:00:52Z",
+          "hours": {
+            "newest_to_alpha": null,
+            "oldest_to_alpha": null,
+            "upstream_to_sync": null,
+            "sync_to_image": null,
+            "image_to_bump": 0.3,
+            "bump_to_alpha": 0.23
+          }
+        }
+      ]
+    },
+    {
+      "csv": "secure-sign-pqc-operator.v0.1.0-alpha.150",
+      "at": "2026-12-29T00:36:48Z",
+      "operator_commit": "d57494e89e1f2bd55394778f00afaa33058ae3cf",
+      "components": [
+        {
+          "repo": "timestamp-authority",
+          "commit": "dbf0c8c140133e73ca5b908e23d4b6e2d28d3d99",
+          "upstream": null,
+          "synced_at": null,
+          "image_at": "2026-12-28T23:44:40Z",
+          "bump_at": "2026-12-29T00:09:03Z",
+          "hours": {
+            "newest_to_alpha": null,
+            "oldest_to_alpha": null,
+            "upstream_to_sync": null,
+            "sync_to_image": null,
+            "image_to_bump": 0.41,
+            "bump_to_alpha": 0.46
+          }
+        }
+      ]
     }
   ],
   "incidents": [
@@ -6688,13 +6734,13 @@
       "date": "2026-12-29",
       "repo": "cosign",
       "behind": 4,
-      "age_hours": 3.57
+      "age_hours": 4.54
     },
     {
       "date": "2026-12-29",
       "repo": "dex",
       "behind": 11,
-      "age_hours": 16.53
+      "age_hours": 17.5
     },
     {
       "date": "2026-12-29",
@@ -6724,7 +6770,7 @@
       "date": "2026-12-29",
       "repo": "rekor-tiles",
       "behind": 5,
-      "age_hours": 16.07
+      "age_hours": 17.04
     },
     {
       "date": "2026-12-29",
@@ -6748,26 +6794,10 @@
   "open_prs": [
     {
       "repo": "secure-sign-pqc-operator",
-      "pr": 165,
-      "title": "Bump the 2.0 rekor-v3 image to rekor-tiles rhtas/main 19d01b905524",
-      "author": "sealhouse-bot[bot]",
-      "opened_at": "2026-12-28T23:43:49Z",
-      "kind": "bump"
-    },
-    {
-      "repo": "secure-sign-pqc-operator",
-      "pr": 167,
-      "title": "Bump the 2.0 tsa image to timestamp-authority rhtas/main dbf0c8c14013",
-      "author": "sealhouse-bot[bot]",
-      "opened_at": "2026-12-28T23:45:31Z",
-      "kind": "bump"
-    },
-    {
-      "repo": "sigstore-go",
-      "pr": 73,
-      "title": "UPSTREAM: 749: Change ML-DSA-44 receipt type to 0x01 to match idleaf-…",
+      "pr": 168,
+      "title": "Bump the 2.0 rekor-v3 image to rekor-tiles 19d01b905524 and sign identity entries with receipt type 0x01",
       "author": "knrc",
-      "opened_at": "2026-12-28T23:47:50Z",
+      "opened_at": "2026-12-29T00:32:29Z",
       "kind": "other"
     }
   ],
@@ -7530,6 +7560,22 @@
           "label": "drop",
           "title": "Pin ci 8f739f69e10e",
           "pr": null
+        },
+        {
+          "sha": "e85becf846948f5665f7ef169d0401c12cfa7937",
+          "at": "2026-12-29T00:24:27Z",
+          "label": "749",
+          "title": "Change ML-DSA-44 receipt type to 0x01 to match idleaf-tlog (#73)",
+          "pr": {
+            "state": "open",
+            "head": "d07e4c21e7815f73d0dce2ff711c1e50d8c3dbe4",
+            "url": "https://github.com/sigstore/sigstore-go/pull/749",
+            "number": 749,
+            "carried": "d07e4c21e7815f73d0dce2ff711c1e50d8c3dbe4",
+            "action": null,
+            "replaced_by": null,
+            "changed": false
+          }
         }
       ]
     },
@@ -7657,5 +7703,5 @@
       ]
     }
   ],
-  "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.148"
+  "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.150"
 }
