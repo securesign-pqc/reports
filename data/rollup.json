@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "first": "2026-11-17",
-  "last": "2026-12-28",
-  "last_collected_at": "2026-12-29T00:02:24Z",
-  "last_attempt_at": "2026-12-29T00:02:24Z",
+  "last": "2026-12-29",
+  "last_collected_at": "2026-12-29T00:03:12Z",
+  "last_attempt_at": "2026-12-29T00:03:12Z",
   "days": [
     {
       "date": "2026-11-17",
@@ -623,6 +623,21 @@
       "hands_off": 26,
       "runs": 79,
       "runs_failed": 1
+    },
+    {
+      "date": "2026-12-29",
+      "status": "ok",
+      "partial": true,
+      "run": "https://github.com/securesign-pqc/ci/actions/runs/52413100379",
+      "syncs": 0,
+      "syncs_closed": 0,
+      "upstream_commits": 0,
+      "images": 0,
+      "alphas": 1,
+      "prs": 1,
+      "hands_off": 1,
+      "runs": 4,
+      "runs_failed": 0
     }
   ],
   "alphas": [
@@ -2490,6 +2505,12 @@
           }
         }
       ]
+    },
+    {
+      "csv": "secure-sign-pqc-operator.v0.1.0-alpha.148",
+      "at": "2026-12-29T00:01:27Z",
+      "operator_commit": "7fa68c857cc90a617abe75a992fbdca92095013c",
+      "components": []
     }
   ],
   "incidents": [
@@ -6667,13 +6688,13 @@
       "date": "2026-12-29",
       "repo": "cosign",
       "behind": 4,
-      "age_hours": 3.55
+      "age_hours": 3.57
     },
     {
       "date": "2026-12-29",
       "repo": "dex",
       "behind": 11,
-      "age_hours": 16.52
+      "age_hours": 16.53
     },
     {
       "date": "2026-12-29",
@@ -6703,7 +6724,7 @@
       "date": "2026-12-29",
       "repo": "rekor-tiles",
       "behind": 5,
-      "age_hours": 16.05
+      "age_hours": 16.07
     },
     {
       "date": "2026-12-29",
@@ -7636,5 +7657,5 @@
       ]
     }
   ],
-  "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.147"
+  "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.148"
 }
