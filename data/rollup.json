@@ -2,8 +2,8 @@
   "schema": 1,
   "first": "2026-11-17",
   "last": "2026-12-29",
-  "last_collected_at": "2026-12-29T01:01:31Z",
-  "last_attempt_at": "2026-12-29T01:01:31Z",
+  "last_collected_at": "2026-12-29T02:01:39Z",
+  "last_attempt_at": "2026-12-29T02:01:39Z",
   "days": [
     {
       "date": "2026-11-17",
@@ -628,15 +628,15 @@
       "date": "2026-12-29",
       "status": "ok",
       "partial": true,
-      "run": "https://github.com/securesign-pqc/ci/actions/runs/52421461952",
+      "run": "https://github.com/securesign-pqc/ci/actions/runs/52429581893",
       "syncs": 0,
       "syncs_closed": 0,
       "upstream_commits": 0,
       "images": 0,
-      "alphas": 3,
-      "prs": 3,
+      "alphas": 4,
+      "prs": 4,
       "hands_off": 2,
-      "runs": 13,
+      "runs": 16,
       "runs_failed": 0
     }
   ],
@@ -2557,6 +2557,12 @@
           }
         }
       ]
+    },
+    {
+      "csv": "secure-sign-pqc-operator.v0.1.0-alpha.151",
+      "at": "2026-12-29T01:55:38Z",
+      "operator_commit": "37d65505fb80f3b54ad578b9d9019d5fb464e785",
+      "components": []
     }
   ],
   "incidents": [
@@ -6734,13 +6740,13 @@
       "date": "2026-12-29",
       "repo": "cosign",
       "behind": 4,
-      "age_hours": 4.54
+      "age_hours": 5.54
     },
     {
       "date": "2026-12-29",
       "repo": "dex",
       "behind": 11,
-      "age_hours": 17.5
+      "age_hours": 18.51
     },
     {
       "date": "2026-12-29",
@@ -6770,7 +6776,7 @@
       "date": "2026-12-29",
       "repo": "rekor-tiles",
       "behind": 5,
-      "age_hours": 17.04
+      "age_hours": 18.04
     },
     {
       "date": "2026-12-29",
@@ -6791,16 +6797,7 @@
       "age_hours": null
     }
   ],
-  "open_prs": [
-    {
-      "repo": "secure-sign-pqc-operator",
-      "pr": 168,
-      "title": "Bump the 2.0 rekor-v3 image to rekor-tiles 19d01b905524 and sign identity entries with receipt type 0x01",
-      "author": "knrc",
-      "opened_at": "2026-12-29T00:32:29Z",
-      "kind": "other"
-    }
-  ],
+  "open_prs": [],
   "carries": [
     {
       "repo": "cosign",
@@ -7703,5 +7700,5 @@
       ]
     }
   ],
-  "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.150"
+  "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.151"
 }
