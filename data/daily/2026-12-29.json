@@ -8,10 +8,10 @@
     "to": "2026-12-30T00:00:00Z"
   },
   "run": {
-    "id": "52506217726",
-    "url": "https://github.com/securesign-pqc/ci/actions/runs/52506217726",
+    "id": "52515942410",
+    "url": "https://github.com/securesign-pqc/ci/actions/runs/52515942410",
     "ci": "dd8b087030498dad8e259c9d4a10bdbd463fcdb3",
-    "collected_at": "2026-12-29T11:01:25Z"
+    "collected_at": "2026-12-29T12:01:55Z"
   },
   "syncs": [
     {
@@ -2445,7 +2445,7 @@
     }
   ],
   "snapshot": {
-    "at": "2026-12-29T11:01:25Z",
+    "at": "2026-12-29T12:01:55Z",
     "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.153",
     "behind": [
       {
@@ -2455,7 +2455,7 @@
       },
       {
         "repo": "dex",
-        "behind": 8,
+        "behind": 10,
         "oldest_at": "2026-12-29T06:51:15Z"
       },
       {
