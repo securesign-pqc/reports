@@ -2,8 +2,8 @@
   "schema": 1,
   "first": "2026-11-17",
   "last": "2026-12-29",
-  "last_collected_at": "2026-12-29T02:01:39Z",
-  "last_attempt_at": "2026-12-29T02:01:39Z",
+  "last_collected_at": "2026-12-29T06:01:11Z",
+  "last_attempt_at": "2026-12-29T06:01:11Z",
   "days": [
     {
       "date": "2026-11-17",
@@ -628,15 +628,15 @@
       "date": "2026-12-29",
       "status": "ok",
       "partial": true,
-      "run": "https://github.com/securesign-pqc/ci/actions/runs/52429581893",
+      "run": "https://github.com/securesign-pqc/ci/actions/runs/52460774543",
       "syncs": 0,
       "syncs_closed": 0,
       "upstream_commits": 0,
-      "images": 0,
+      "images": 2,
       "alphas": 4,
-      "prs": 4,
-      "hands_off": 2,
-      "runs": 16,
+      "prs": 7,
+      "hands_off": 5,
+      "runs": 26,
       "runs_failed": 0
     }
   ],
@@ -6740,13 +6740,13 @@
       "date": "2026-12-29",
       "repo": "cosign",
       "behind": 4,
-      "age_hours": 5.54
+      "age_hours": 9.53
     },
     {
       "date": "2026-12-29",
       "repo": "dex",
       "behind": 11,
-      "age_hours": 18.51
+      "age_hours": 22.5
     },
     {
       "date": "2026-12-29",
@@ -6776,7 +6776,7 @@
       "date": "2026-12-29",
       "repo": "rekor-tiles",
       "behind": 5,
-      "age_hours": 18.04
+      "age_hours": 22.03
     },
     {
       "date": "2026-12-29",
@@ -6797,7 +6797,16 @@
       "age_hours": null
     }
   ],
-  "open_prs": [],
+  "open_prs": [
+    {
+      "repo": "secure-sign-pqc-operator",
+      "pr": 169,
+      "title": "Bump the 2.0 rekor-v3 image to rekor-tiles rhtas/main 517fc712e342",
+      "author": "sealhouse-bot[bot]",
+      "opened_at": "2026-12-29T05:48:18Z",
+      "kind": "bump"
+    }
+  ],
   "carries": [
     {
       "repo": "cosign",
@@ -6884,6 +6893,13 @@
           "at": "2026-12-28T23:43:08Z",
           "label": "drop",
           "title": "Pin ci 8f739f69e10e",
+          "pr": null
+        },
+        {
+          "sha": "f4fcc9ae4b9be0a8283b9e88fdcf4fb71bebab48",
+          "at": "2026-12-29T05:47:47Z",
+          "label": "drop",
+          "title": "Replace modules as ci's replaces.lock asks",
           "pr": null
         }
       ]
@@ -7414,6 +7430,13 @@
           "label": "drop",
           "title": "Pin ci 8f739f69e10e",
           "pr": null
+        },
+        {
+          "sha": "517fc712e3422428e25ea1a011c3a46e720cf21d",
+          "at": "2026-12-29T05:45:11Z",
+          "label": "drop",
+          "title": "Replace modules as ci's replaces.lock asks",
+          "pr": null
         }
       ]
     },
@@ -7694,6 +7717,55 @@
               "path": "go.mod",
               "replaced": "github.com/securesign-pqc/fulcio v1.10.3-rhtas.4",
               "state": "applied"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "module": "github.com/sigstore/sigstore-go",
+      "fork_module": "github.com/securesign-pqc/sigstore-go",
+      "version": "v1.4.3-rhtas.1",
+      "drop": "upstream-pr=749",
+      "reason": "ML-DSA-44 identity receipt type 0x01 to match rekor-tiles",
+      "condition": {
+        "kind": "pr",
+        "number": 749,
+        "state": "open",
+        "url": "https://github.com/sigstore/sigstore-go/pull/749",
+        "released": null
+      },
+      "consumers": [
+        {
+          "repo": "cosign",
+          "state": "applied",
+          "files": [
+            {
+              "path": "go.mod",
+              "replaced": "github.com/securesign-pqc/sigstore-go v1.4.3-rhtas.1",
+              "state": "applied"
+            }
+          ]
+        },
+        {
+          "repo": "rekor-tiles",
+          "state": "applied",
+          "files": [
+            {
+              "path": "go.mod",
+              "replaced": "github.com/securesign-pqc/sigstore-go v1.4.3-rhtas.1",
+              "state": "applied"
+            }
+          ]
+        },
+        {
+          "repo": "sigstore-go",
+          "state": "other",
+          "files": [
+            {
+              "path": "examples/oci-image-verification/go.mod",
+              "replaced": "../../",
+              "state": "other"
             }
           ]
         }
