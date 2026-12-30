@@ -2,8 +2,8 @@
   "schema": 1,
   "first": "2026-11-17",
   "last": "2026-12-29",
-  "last_collected_at": "2026-12-29T21:02:03Z",
-  "last_attempt_at": "2026-12-29T21:02:03Z",
+  "last_collected_at": "2026-12-30T00:01:48Z",
+  "last_attempt_at": "2026-12-30T00:01:48Z",
   "days": [
     {
       "date": "2026-11-17",
@@ -627,8 +627,8 @@
     {
       "date": "2026-12-29",
       "status": "ok",
-      "partial": true,
-      "run": "https://github.com/securesign-pqc/ci/actions/runs/52612711229",
+      "partial": false,
+      "run": "https://github.com/securesign-pqc/ci/actions/runs/52641705299",
       "syncs": 3,
       "syncs_closed": 0,
       "upstream_commits": 20,
@@ -6834,14 +6834,14 @@
     {
       "date": "2026-12-29",
       "repo": "cosign",
-      "behind": 1,
-      "age_hours": 2.64
+      "behind": 4,
+      "age_hours": 3.55
     },
     {
       "date": "2026-12-29",
       "repo": "dex",
-      "behind": 13,
-      "age_hours": 14.18
+      "behind": 11,
+      "age_hours": 16.52
     },
     {
       "date": "2026-12-29",
@@ -6870,8 +6870,8 @@
     {
       "date": "2026-12-29",
       "repo": "rekor-tiles",
-      "behind": 0,
-      "age_hours": null
+      "behind": 5,
+      "age_hours": 16.05
     },
     {
       "date": "2026-12-29",
@@ -6887,6 +6887,66 @@
     },
     {
       "date": "2026-12-29",
+      "repo": "timestamp-authority",
+      "behind": 0,
+      "age_hours": null
+    },
+    {
+      "date": "2026-12-30",
+      "repo": "cosign",
+      "behind": 1,
+      "age_hours": 5.63
+    },
+    {
+      "date": "2026-12-30",
+      "repo": "dex",
+      "behind": 13,
+      "age_hours": 17.18
+    },
+    {
+      "date": "2026-12-30",
+      "repo": "fulcio",
+      "behind": 0,
+      "age_hours": null
+    },
+    {
+      "date": "2026-12-30",
+      "repo": "go-oidc",
+      "behind": 0,
+      "age_hours": null
+    },
+    {
+      "date": "2026-12-30",
+      "repo": "go-tuf",
+      "behind": 0,
+      "age_hours": null
+    },
+    {
+      "date": "2026-12-30",
+      "repo": "protobuf-specs",
+      "behind": 0,
+      "age_hours": null
+    },
+    {
+      "date": "2026-12-30",
+      "repo": "rekor-tiles",
+      "behind": 0,
+      "age_hours": null
+    },
+    {
+      "date": "2026-12-30",
+      "repo": "sigstore",
+      "behind": 0,
+      "age_hours": null
+    },
+    {
+      "date": "2026-12-30",
+      "repo": "sigstore-go",
+      "behind": 0,
+      "age_hours": null
+    },
+    {
+      "date": "2026-12-30",
       "repo": "timestamp-authority",
       "behind": 0,
       "age_hours": null
