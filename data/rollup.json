@@ -2,8 +2,8 @@
   "schema": 1,
   "first": "2026-11-17",
   "last": "2026-12-30",
-  "last_collected_at": "2026-12-30T15:01:39Z",
-  "last_attempt_at": "2026-12-30T15:01:39Z",
+  "last_collected_at": "2026-12-30T16:01:52Z",
+  "last_attempt_at": "2026-12-30T16:01:52Z",
   "days": [
     {
       "date": "2026-11-17",
@@ -643,15 +643,15 @@
       "date": "2026-12-30",
       "status": "ok",
       "partial": true,
-      "run": "https://github.com/securesign-pqc/ci/actions/runs/52775765606",
-      "syncs": 2,
+      "run": "https://github.com/securesign-pqc/ci/actions/runs/52786623493",
+      "syncs": 3,
       "syncs_closed": 0,
-      "upstream_commits": 14,
-      "images": 2,
+      "upstream_commits": 15,
+      "images": 3,
       "alphas": 0,
-      "prs": 2,
-      "hands_off": 2,
-      "runs": 19,
+      "prs": 3,
+      "hands_off": 3,
+      "runs": 24,
       "runs_failed": 0
     }
   ],
@@ -3841,7 +3841,7 @@
     },
     {
       "date": "2026-12-30",
-      "conclusion": null,
+      "conclusion": "success",
       "url": "https://github.com/securesign-pqc/ci/actions/runs/52766154557",
       "jobs": {
         "changes": "success",
@@ -3857,8 +3857,9 @@
         "rebuild (fulcio)": "success",
         "rebuild (rekor-tiles)": "success",
         "rebuild (timestamp-authority)": "success",
+        "record": "success",
         "report": "success",
-        "soak": null,
+        "soak": "success",
         "vulns": "success"
       }
     }
@@ -4211,6 +4212,16 @@
       "goroutines": "170.5",
       "heap_mib": "13.1",
       "sys_mib": "34.3",
+      "kills": "14",
+      "result": "pass"
+    },
+    {
+      "date": "2026-12-30T15:34:42Z",
+      "commit": "117f3e237bd5",
+      "csv": "secure-sign-pqc-operator.v0.1.0-alpha.153",
+      "goroutines": "170",
+      "heap_mib": "14.6",
+      "sys_mib": "30.2",
       "kills": "14",
       "result": "pass"
     }
@@ -6945,8 +6956,8 @@
     {
       "date": "2026-12-30",
       "repo": "dex",
-      "behind": 1,
-      "age_hours": 7.48
+      "behind": 2,
+      "age_hours": 0.51
     },
     {
       "date": "2026-12-30",
@@ -7064,42 +7075,42 @@
       "repo": "dex",
       "commits": [
         {
-          "sha": "d7f649774ec09d93be7e214ea59a8abdbd432cb3",
+          "sha": "4fa0e95f38611ae0af873e7ded52581e9b547e53",
           "at": "2026-11-10T01:40:59Z",
           "label": "carry",
           "title": "sealhouse CI callers",
           "pr": null
         },
         {
-          "sha": "f1bed5a8382f3ca387ed9fb9765b6a1823dba279",
+          "sha": "19f672382b466c3198e042e73c82c8108f429a34",
           "at": "2026-11-10T01:40:59Z",
           "label": "carry",
           "title": "Remove the Dependabot config",
           "pr": null
         },
         {
-          "sha": "ed64db131f80242ca1187b8dcb56cab473d9ac41",
+          "sha": "dd53d50fba98907d9792cfd620d3753006ac1104",
           "at": "2026-11-10T17:58:30Z",
           "label": "carry",
           "title": "Hummingbird FIPS image build for dex (#1)",
           "pr": null
         },
         {
-          "sha": "8ce1dacdab5b6a7db981d3a5359843128bf2de7c",
+          "sha": "37d9dbf1400876724cc8ac8adc954b13fd64e045",
           "at": "2026-12-07T17:01:55Z",
           "label": "carry",
           "title": "Let the merge lane sign its image keylessly (#35)",
           "pr": null
         },
         {
-          "sha": "2eaec431dd20d140fe27c27ae7f387534d64b632",
+          "sha": "b696eba8fb0b090fdaa74dc8026405f2857196ea",
           "at": "2026-12-16T08:53:27Z",
           "label": "drop",
           "title": "Fix GO-2026-7051",
           "pr": null
         },
         {
-          "sha": "e210b83fdbb553437de3902cd3c14089ac475057",
+          "sha": "45b3ad3eaa24a8bfb78affa709aeac2a03ac6d0c",
           "at": "2026-12-28T23:39:42Z",
           "label": "drop",
           "title": "Pin ci 8f739f69e10e",
