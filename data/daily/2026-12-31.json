@@ -8,10 +8,10 @@
     "to": "2027-01-01T00:00:00Z"
   },
   "run": {
-    "id": "52944135817",
-    "url": "https://github.com/securesign-pqc/ci/actions/runs/52944135817",
+    "id": "52952475821",
+    "url": "https://github.com/securesign-pqc/ci/actions/runs/52952475821",
     "ci": "8ea32caaa498c65a95e2b4e75a11def6720b5525",
-    "collected_at": "2026-12-31T10:01:33Z"
+    "collected_at": "2026-12-31T11:01:04Z"
   },
   "syncs": [
     {
@@ -580,11 +580,52 @@
       "event": "workflow_dispatch",
       "branch": "main",
       "sha": "6de96a77b951b75ca975fabf4d8e32a4906c616e",
-      "status": "in_progress",
-      "conclusion": null,
+      "status": "completed",
+      "conclusion": "success",
       "created_at": "2026-12-31T09:45:31Z",
-      "updated_at": "2026-12-31T09:45:40Z",
-      "url": "https://github.com/securesign-pqc/secure-sign-pqc-operator/actions/runs/52942133755"
+      "updated_at": "2026-12-31T10:08:24Z",
+      "url": "https://github.com/securesign-pqc/secure-sign-pqc-operator/actions/runs/52942133755",
+      "jobs": [
+        "resilience"
+      ],
+      "steps": {
+        "resilience / Set up job": "success",
+        "resilience / Initialize containers": "success",
+        "resilience / Checkout": "success",
+        "resilience / Tree before": "success",
+        "resilience / Toolchain": "success",
+        "resilience / Tools": "success",
+        "resilience / Resilience scenarios": "success",
+        "resilience / Generated and formatted files unchanged": "success",
+        "resilience / Stop containers": "success",
+        "resilience / Complete job": "success"
+      }
+    },
+    {
+      "repo": "ci",
+      "workflow": "sealhouse-watch",
+      "id": 52946289950,
+      "event": "workflow_dispatch",
+      "branch": "main",
+      "sha": "8ea32caaa498c65a95e2b4e75a11def6720b5525",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-31T10:15:14Z",
+      "updated_at": "2026-12-31T10:15:55Z",
+      "url": "https://github.com/securesign-pqc/ci/actions/runs/52946289950",
+      "jobs": [
+        "watch"
+      ],
+      "steps": {
+        "watch / Set up job": "success",
+        "watch / Scripts": "success",
+        "watch / Toolchain": "success",
+        "watch / Go findings": "success",
+        "watch / Pins": "success",
+        "watch / PRs": "success",
+        "watch / Record": "success",
+        "watch / Complete job": "success"
+      }
     }
   ],
   "nightly": [
@@ -735,9 +776,106 @@
       "due": ""
     }
   ],
-  "watch": [],
+  "watch": [
+    {
+      "date": "2026-12-31T10:15:43Z",
+      "pin": "HI_GO_BUILDER",
+      "policy": "follow",
+      "state": "ok",
+      "pinned": "1.27.5",
+      "pinned_built": "2026-12-28T03:04:35Z",
+      "latest": "1.27.5",
+      "latest_built": "2026-12-28T03:04:35Z",
+      "take": "",
+      "problem": ""
+    },
+    {
+      "date": "2026-12-31T10:15:43Z",
+      "pin": "HI_CORE_RUNTIME",
+      "policy": "follow",
+      "state": "ok",
+      "pinned": "2.43",
+      "pinned_built": "2026-12-27T21:54:13Z",
+      "latest": "2.43",
+      "latest_built": "2026-12-27T21:54:13Z",
+      "take": "",
+      "problem": ""
+    },
+    {
+      "date": "2026-12-31T10:15:43Z",
+      "pin": "HI_NGINX",
+      "policy": "follow",
+      "state": "ok",
+      "pinned": "1.30.9",
+      "pinned_built": "2026-12-21T23:26:23Z",
+      "latest": "1.30.9",
+      "latest_built": "2026-12-24T04:21:12Z",
+      "take": "",
+      "problem": ""
+    },
+    {
+      "date": "2026-12-31T10:15:43Z",
+      "pin": "OPM",
+      "policy": "release",
+      "state": "ok",
+      "pinned": "v1.74.0",
+      "pinned_built": "",
+      "latest": "v1.74.0",
+      "latest_built": "",
+      "take": "",
+      "problem": ""
+    },
+    {
+      "date": "2026-12-31T10:15:43Z",
+      "pin": "KIND_NODE",
+      "policy": "none",
+      "state": "unwatched",
+      "pinned": "",
+      "pinned_built": "",
+      "latest": "",
+      "latest_built": "",
+      "take": "",
+      "problem": ""
+    },
+    {
+      "date": "2026-12-31T10:15:43Z",
+      "pin": "REGISTRY",
+      "policy": "none",
+      "state": "unwatched",
+      "pinned": "",
+      "pinned_built": "",
+      "latest": "",
+      "latest_built": "",
+      "take": "",
+      "problem": ""
+    },
+    {
+      "date": "2026-12-31T10:15:43Z",
+      "pin": "MICROSHIFT",
+      "policy": "minor",
+      "state": "ok",
+      "pinned": "5.0",
+      "pinned_built": "",
+      "latest": "5.0",
+      "latest_built": "",
+      "take": "",
+      "problem": ""
+    },
+    {
+      "date": "2026-12-31T10:15:43Z",
+      "pin": "Go",
+      "policy": "go",
+      "state": "ok",
+      "pinned": "1.27.5",
+      "pinned_built": "",
+      "latest": "1.27.5",
+      "latest_built": "",
+      "take": "",
+      "problem": ""
+    }
+  ],
   "snapshot": {
-    "at": "2026-12-31T10:01:33Z",
+    "at": "2026-12-31T11:01:04Z",
     "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.153",
     "behind": [
       {
@@ -1671,7 +1809,7 @@
     "open_prs": [],
     "pins": [
       {
-        "date": "2026-12-30T14:06:21Z",
+        "date": "2026-12-31T10:15:43Z",
         "pin": "HI_GO_BUILDER",
         "policy": "follow",
         "state": "ok",
@@ -1683,7 +1821,7 @@
         "problem": ""
       },
       {
-        "date": "2026-12-30T14:06:21Z",
+        "date": "2026-12-31T10:15:43Z",
         "pin": "HI_CORE_RUNTIME",
         "policy": "follow",
         "state": "ok",
@@ -1695,7 +1833,7 @@
         "problem": ""
       },
       {
-        "date": "2026-12-30T14:06:21Z",
+        "date": "2026-12-31T10:15:43Z",
         "pin": "HI_NGINX",
         "policy": "follow",
         "state": "ok",
@@ -1707,7 +1845,7 @@
         "problem": ""
       },
       {
-        "date": "2026-12-30T14:06:21Z",
+        "date": "2026-12-31T10:15:43Z",
         "pin": "OPM",
         "policy": "release",
         "state": "ok",
@@ -1719,7 +1857,7 @@
         "problem": ""
       },
       {
-        "date": "2026-12-30T14:06:21Z",
+        "date": "2026-12-31T10:15:43Z",
         "pin": "KIND_NODE",
         "policy": "none",
         "state": "unwatched",
@@ -1731,7 +1869,7 @@
         "problem": ""
       },
       {
-        "date": "2026-12-30T14:06:21Z",
+        "date": "2026-12-31T10:15:43Z",
         "pin": "REGISTRY",
         "policy": "none",
         "state": "unwatched",
@@ -1743,7 +1881,7 @@
         "problem": ""
       },
       {
-        "date": "2026-12-30T14:06:21Z",
+        "date": "2026-12-31T10:15:43Z",
         "pin": "MICROSHIFT",
         "policy": "minor",
         "state": "ok",
@@ -1755,7 +1893,7 @@
         "problem": ""
       },
       {
-        "date": "2026-12-30T14:06:21Z",
+        "date": "2026-12-31T10:15:43Z",
         "pin": "Go",
         "policy": "go",
         "state": "ok",
