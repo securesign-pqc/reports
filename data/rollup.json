@@ -2,8 +2,8 @@
   "schema": 1,
   "first": "2026-11-17",
   "last": "2026-12-31",
-  "last_collected_at": "2026-12-31T02:01:27Z",
-  "last_attempt_at": "2026-12-31T02:01:27Z",
+  "last_collected_at": "2026-12-31T07:01:03Z",
+  "last_attempt_at": "2026-12-31T07:01:03Z",
   "days": [
     {
       "date": "2026-11-17",
@@ -658,16 +658,16 @@
       "date": "2026-12-31",
       "status": "ok",
       "partial": true,
-      "run": "https://github.com/securesign-pqc/ci/actions/runs/52882882561",
-      "syncs": 0,
+      "run": "https://github.com/securesign-pqc/ci/actions/runs/52919974911",
+      "syncs": 2,
       "syncs_closed": 0,
-      "upstream_commits": 0,
-      "images": 0,
+      "upstream_commits": 5,
+      "images": 2,
       "alphas": 0,
-      "prs": 0,
-      "hands_off": 0,
-      "runs": 2,
-      "runs_failed": 0
+      "prs": 3,
+      "hands_off": 3,
+      "runs": 14,
+      "runs_failed": 1
     }
   ],
   "alphas": [
@@ -2960,6 +2960,16 @@
       "to": "2026-12-28T23:42:35Z",
       "hours": 13.3,
       "run": "https://github.com/securesign-pqc/dex/actions/runs/52275321348"
+    },
+    {
+      "repo": "secure-sign-pqc-operator",
+      "workflow": "sealhouse-merge",
+      "branch": "main",
+      "step": "merge / publish / Publish",
+      "from": "2026-12-31T06:32:47Z",
+      "to": null,
+      "hours": null,
+      "run": "https://github.com/securesign-pqc/secure-sign-pqc-operator/actions/runs/52916568166"
     }
   ],
   "nightly": [
@@ -7031,8 +7041,8 @@
     {
       "date": "2026-12-31",
       "repo": "dex",
-      "behind": 4,
-      "age_hours": 10.5
+      "behind": 0,
+      "age_hours": null
     },
     {
       "date": "2026-12-31",
@@ -7061,8 +7071,8 @@
     {
       "date": "2026-12-31",
       "repo": "rekor-tiles",
-      "behind": 1,
-      "age_hours": 0.91
+      "behind": 0,
+      "age_hours": null
     },
     {
       "date": "2026-12-31",
@@ -7150,42 +7160,42 @@
       "repo": "dex",
       "commits": [
         {
-          "sha": "4fa0e95f38611ae0af873e7ded52581e9b547e53",
+          "sha": "9e887647166dcde4d33748e55769787d3e4783fa",
           "at": "2026-11-10T01:40:59Z",
           "label": "carry",
           "title": "sealhouse CI callers",
           "pr": null
         },
         {
-          "sha": "19f672382b466c3198e042e73c82c8108f429a34",
+          "sha": "64c2df33c0bf1b6d0c115319ea080f4e256d0d7d",
           "at": "2026-11-10T01:40:59Z",
           "label": "carry",
           "title": "Remove the Dependabot config",
           "pr": null
         },
         {
-          "sha": "dd53d50fba98907d9792cfd620d3753006ac1104",
+          "sha": "3a2648e545cdb350135249a69d60a63395b35dac",
           "at": "2026-11-10T17:58:30Z",
           "label": "carry",
           "title": "Hummingbird FIPS image build for dex (#1)",
           "pr": null
         },
         {
-          "sha": "37d9dbf1400876724cc8ac8adc954b13fd64e045",
+          "sha": "ac5f5c53209394f25602ddfeeebadcf1e8a1bafd",
           "at": "2026-12-07T17:01:55Z",
           "label": "carry",
           "title": "Let the merge lane sign its image keylessly (#35)",
           "pr": null
         },
         {
-          "sha": "b696eba8fb0b090fdaa74dc8026405f2857196ea",
+          "sha": "4a2c96eb97c692a893e8e6359f61634a6f8a9627",
           "at": "2026-12-16T08:53:27Z",
           "label": "drop",
           "title": "Fix GO-2026-7051",
           "pr": null
         },
         {
-          "sha": "45b3ad3eaa24a8bfb78affa709aeac2a03ac6d0c",
+          "sha": "c71301e38f6e08ffd2d6fa374d9d3eca6699777b",
           "at": "2026-12-28T23:39:42Z",
           "label": "drop",
           "title": "Pin ci 8f739f69e10e",
@@ -7581,35 +7591,35 @@
       "repo": "rekor-tiles",
       "commits": [
         {
-          "sha": "2e23a0ef666877fb326b50037d1af6c0c8343ed9",
+          "sha": "67306b92dc2b5b69725a8f62e8caef897315f40f",
           "at": "2026-10-31T15:26:12Z",
           "label": "carry",
           "title": "Hummingbird FIPS image build for rekor-server (POSIX) and sealhouse CI callers",
           "pr": null
         },
         {
-          "sha": "a8fc12403f11d3c2c9713e92a30fb113d975486f",
+          "sha": "396957fd9a6d2d492535db483a8a51e7af1d65c9",
           "at": "2026-11-05T14:15:04Z",
           "label": "carry",
           "title": "Remove the Dependabot config",
           "pr": null
         },
         {
-          "sha": "e0fc2397ff07d625706a1d3acc2fcdc0e3ce6f82",
+          "sha": "3d00a27cab78bfc255bd196dc1fa1446c7311b45",
           "at": "2026-11-06T00:09:31Z",
           "label": "carry",
           "title": "Hand the PR lane off to ci",
           "pr": null
         },
         {
-          "sha": "3e3cb16e547aac63e88a84fa3240b90e8fb35110",
+          "sha": "74f8ed5922c0dc6edde25f931183e9c5787f89e6",
           "at": "2026-11-27T18:11:39Z",
           "label": "drop",
           "title": "Replace modules as ci's replaces.lock asks",
           "pr": null
         },
         {
-          "sha": "e720c59e3858f76930385deee01d6abeaef8221c",
+          "sha": "f8a11426a99cb1dae01d02ca03fb3dcefa3d2932",
           "at": "2026-12-04T14:32:30Z",
           "label": "1036",
           "title": "Support ML-DSA signed OIDC tokens (#36)",
@@ -7625,14 +7635,14 @@
           }
         },
         {
-          "sha": "832391f72cfb4a82686524db162595d1d68532fe",
+          "sha": "c64836f2500805baf16bf7a876a7370314fbf252",
           "at": "2026-12-07T17:02:12Z",
           "label": "carry",
           "title": "Let the merge lane sign its image keylessly (#42)",
           "pr": null
         },
         {
-          "sha": "ccc60f3abda62facfa5c7d383ec1a84f460edbc8",
+          "sha": "3153baabf525b2885d27591e84490aa0c4349edc",
           "at": "2026-12-28T23:40:29Z",
           "label": "drop",
           "title": "Pin ci 8f739f69e10e",
