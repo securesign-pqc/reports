@@ -8,10 +8,10 @@
     "to": "2027-01-02T00:00:00Z"
   },
   "run": {
-    "id": "53065999604",
-    "url": "https://github.com/securesign-pqc/ci/actions/runs/53065999604",
+    "id": "53103966869",
+    "url": "https://github.com/securesign-pqc/ci/actions/runs/53103966869",
     "ci": "8ea32caaa498c65a95e2b4e75a11def6720b5525",
-    "collected_at": "2027-01-01T01:00:46Z"
+    "collected_at": "2027-01-01T07:01:15Z"
   },
   "syncs": [],
   "images": [],
@@ -63,6 +63,76 @@
         "update / Update bump PRs": "success",
         "update / Complete job": "success"
       }
+    },
+    {
+      "repo": "ci",
+      "workflow": "sealhouse-sync",
+      "id": 53099266959,
+      "event": "workflow_dispatch",
+      "branch": "main",
+      "sha": "8ea32caaa498c65a95e2b4e75a11def6720b5525",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2027-01-01T06:15:07Z",
+      "updated_at": "2027-01-01T06:16:11Z",
+      "url": "https://github.com/securesign-pqc/ci/actions/runs/53099266959",
+      "jobs": [
+        "sync"
+      ],
+      "steps": {
+        "sync / Set up job": "success",
+        "sync / Scripts": "success",
+        "sync / Finish green syncs": "success",
+        "sync / Hand off": "success",
+        "sync / Start syncs": "success",
+        "sync / Complete job": "success"
+      }
+    },
+    {
+      "repo": "ci",
+      "workflow": "sealhouse-sync",
+      "id": 53102437282,
+      "event": "workflow_dispatch",
+      "branch": "main",
+      "sha": "8ea32caaa498c65a95e2b4e75a11def6720b5525",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2027-01-01T06:45:06Z",
+      "updated_at": "2027-01-01T06:45:32Z",
+      "url": "https://github.com/securesign-pqc/ci/actions/runs/53102437282",
+      "jobs": [
+        "sync"
+      ],
+      "steps": {
+        "sync / Set up job": "success",
+        "sync / Scripts": "success",
+        "sync / Finish green syncs": "success",
+        "sync / Hand off": "success",
+        "sync / Complete job": "success"
+      }
+    },
+    {
+      "repo": "ci",
+      "workflow": "sealhouse-bump-update",
+      "id": 53102439892,
+      "event": "workflow_dispatch",
+      "branch": "main",
+      "sha": "8ea32caaa498c65a95e2b4e75a11def6720b5525",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2027-01-01T06:45:08Z",
+      "updated_at": "2027-01-01T06:45:30Z",
+      "url": "https://github.com/securesign-pqc/ci/actions/runs/53102439892",
+      "jobs": [
+        "update"
+      ],
+      "steps": {
+        "update / Set up job": "success",
+        "update / Scripts": "success",
+        "update / Merge bot PRs": "success",
+        "update / Update bump PRs": "success",
+        "update / Complete job": "success"
+      }
     }
   ],
   "nightly": [],
@@ -70,7 +140,7 @@
   "vulns": [],
   "watch": [],
   "snapshot": {
-    "at": "2027-01-01T01:00:46Z",
+    "at": "2027-01-01T07:01:15Z",
     "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.153",
     "behind": [
       {
