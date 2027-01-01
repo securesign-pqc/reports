@@ -8,10 +8,10 @@
     "to": "2027-01-02T00:00:00Z"
   },
   "run": {
-    "id": "53198898375",
-    "url": "https://github.com/securesign-pqc/ci/actions/runs/53198898375",
+    "id": "53206030450",
+    "url": "https://github.com/securesign-pqc/ci/actions/runs/53206030450",
     "ci": "8ea32caaa498c65a95e2b4e75a11def6720b5525",
-    "collected_at": "2027-01-01T21:00:56Z"
+    "collected_at": "2027-01-01T22:01:12Z"
   },
   "syncs": [],
   "images": [],
@@ -808,7 +808,7 @@
     }
   ],
   "snapshot": {
-    "at": "2027-01-01T21:00:56Z",
+    "at": "2027-01-01T22:01:12Z",
     "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.155",
     "behind": [
       {
@@ -838,7 +838,7 @@
       },
       {
         "repo": "protobuf-specs",
-        "behind": 1,
+        "behind": 9,
         "oldest_at": "2027-01-01T19:23:23Z"
       },
       {
