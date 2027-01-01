@@ -2,8 +2,8 @@
   "schema": 1,
   "first": "2026-11-17",
   "last": "2027-01-01",
-  "last_collected_at": "2027-01-01T20:01:19Z",
-  "last_attempt_at": "2027-01-01T20:01:19Z",
+  "last_collected_at": "2027-01-01T21:00:56Z",
+  "last_attempt_at": "2027-01-01T21:00:56Z",
   "days": [
     {
       "date": "2026-11-17",
@@ -673,15 +673,15 @@
       "date": "2027-01-01",
       "status": "ok",
       "partial": true,
-      "run": "https://github.com/securesign-pqc/ci/actions/runs/53191689537",
+      "run": "https://github.com/securesign-pqc/ci/actions/runs/53198898375",
       "syncs": 0,
       "syncs_closed": 0,
       "upstream_commits": 0,
       "images": 0,
-      "alphas": 0,
-      "prs": 0,
+      "alphas": 1,
+      "prs": 1,
       "hands_off": 0,
-      "runs": 13,
+      "runs": 17,
       "runs_failed": 1
     }
   ],
@@ -2662,6 +2662,33 @@
           }
         }
       ]
+    },
+    {
+      "csv": "secure-sign-pqc-operator.v0.1.0-alpha.155",
+      "at": "2027-01-01T20:25:47Z",
+      "operator_commit": "7ab4711c3f23a46c131a39666c1b117cf902646a",
+      "components": [
+        {
+          "repo": "rekor-tiles",
+          "commit": "3153baabf525b2885d27591e84490aa0c4349edc",
+          "upstream": {
+            "count": 1,
+            "newest_at": "2026-12-31T01:07:04Z",
+            "oldest_at": "2026-12-31T01:07:04Z"
+          },
+          "synced_at": "2026-12-31T06:20:39Z",
+          "image_at": "2026-12-31T06:23:20Z",
+          "bump_at": "2026-12-31T06:32:44Z",
+          "hours": {
+            "newest_to_alpha": 43.31,
+            "oldest_to_alpha": 43.31,
+            "upstream_to_sync": 5.23,
+            "sync_to_image": 0.04,
+            "image_to_bump": 0.16,
+            "bump_to_alpha": 37.88
+          }
+        }
+      ]
     }
   ],
   "incidents": [
@@ -2982,8 +3009,8 @@
       "branch": "main",
       "step": "merge / publish / Publish",
       "from": "2026-12-31T06:32:47Z",
-      "to": null,
-      "hours": null,
+      "to": "2027-01-01T20:25:32Z",
+      "hours": 37.88,
       "run": "https://github.com/securesign-pqc/secure-sign-pqc-operator/actions/runs/52916568166"
     },
     {
@@ -2992,8 +3019,8 @@
       "branch": "main",
       "step": "resilience / Generated and formatted files unchanged",
       "from": "2027-01-01T09:45:13Z",
-      "to": null,
-      "hours": null,
+      "to": "2027-01-01T20:35:27Z",
+      "hours": 10.84,
       "run": "https://github.com/securesign-pqc/secure-sign-pqc-operator/actions/runs/53121137351"
     }
   ],
@@ -7172,7 +7199,7 @@
       "date": "2027-01-01",
       "repo": "dex",
       "behind": 5,
-      "age_hours": 9.43
+      "age_hours": 10.43
     },
     {
       "date": "2027-01-01",
@@ -7196,7 +7223,7 @@
       "date": "2027-01-01",
       "repo": "protobuf-specs",
       "behind": 1,
-      "age_hours": 0.63
+      "age_hours": 1.63
     },
     {
       "date": "2027-01-01",
@@ -7220,19 +7247,10 @@
       "date": "2027-01-01",
       "repo": "timestamp-authority",
       "behind": 10,
-      "age_hours": 6.66
+      "age_hours": 7.65
     }
   ],
-  "open_prs": [
-    {
-      "repo": "secure-sign-pqc-operator",
-      "pr": 172,
-      "title": "Generate each API package with its generated file's header year",
-      "author": "knrc",
-      "opened_at": "2027-01-01T19:51:22Z",
-      "kind": "other"
-    }
-  ],
+  "open_prs": [],
   "carries": [
     {
       "repo": "cosign",
@@ -8110,5 +8128,5 @@
       ]
     }
   ],
-  "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.153"
+  "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.155"
 }
