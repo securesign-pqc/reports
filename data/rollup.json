@@ -2,8 +2,8 @@
   "schema": 1,
   "first": "2026-11-17",
   "last": "2026-12-31",
-  "last_collected_at": "2026-12-31T19:01:28Z",
-  "last_attempt_at": "2026-12-31T19:01:28Z",
+  "last_collected_at": "2027-01-01T00:01:17Z",
+  "last_attempt_at": "2027-01-01T00:01:17Z",
   "days": [
     {
       "date": "2026-11-17",
@@ -657,8 +657,8 @@
     {
       "date": "2026-12-31",
       "status": "ok",
-      "partial": true,
-      "run": "https://github.com/securesign-pqc/ci/actions/runs/53021483816",
+      "partial": false,
+      "run": "https://github.com/securesign-pqc/ci/actions/runs/53058974438",
       "syncs": 2,
       "syncs_closed": 0,
       "upstream_commits": 5,
@@ -7064,8 +7064,8 @@
     {
       "date": "2026-12-31",
       "repo": "dex",
-      "behind": 0,
-      "age_hours": null
+      "behind": 4,
+      "age_hours": 8.51
     },
     {
       "date": "2026-12-31",
@@ -7111,6 +7111,66 @@
     },
     {
       "date": "2026-12-31",
+      "repo": "timestamp-authority",
+      "behind": 0,
+      "age_hours": null
+    },
+    {
+      "date": "2027-01-01",
+      "repo": "cosign",
+      "behind": 0,
+      "age_hours": null
+    },
+    {
+      "date": "2027-01-01",
+      "repo": "dex",
+      "behind": 0,
+      "age_hours": null
+    },
+    {
+      "date": "2027-01-01",
+      "repo": "fulcio",
+      "behind": 0,
+      "age_hours": null
+    },
+    {
+      "date": "2027-01-01",
+      "repo": "go-oidc",
+      "behind": 0,
+      "age_hours": null
+    },
+    {
+      "date": "2027-01-01",
+      "repo": "go-tuf",
+      "behind": 0,
+      "age_hours": null
+    },
+    {
+      "date": "2027-01-01",
+      "repo": "protobuf-specs",
+      "behind": 0,
+      "age_hours": null
+    },
+    {
+      "date": "2027-01-01",
+      "repo": "rekor-tiles",
+      "behind": 0,
+      "age_hours": null
+    },
+    {
+      "date": "2027-01-01",
+      "repo": "sigstore",
+      "behind": 0,
+      "age_hours": null
+    },
+    {
+      "date": "2027-01-01",
+      "repo": "sigstore-go",
+      "behind": 0,
+      "age_hours": null
+    },
+    {
+      "date": "2027-01-01",
       "repo": "timestamp-authority",
       "behind": 0,
       "age_hours": null
