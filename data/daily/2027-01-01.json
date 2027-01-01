@@ -8,10 +8,10 @@
     "to": "2027-01-02T00:00:00Z"
   },
   "run": {
-    "id": "53184466590",
-    "url": "https://github.com/securesign-pqc/ci/actions/runs/53184466590",
+    "id": "53191689537",
+    "url": "https://github.com/securesign-pqc/ci/actions/runs/53191689537",
     "ci": "8ea32caaa498c65a95e2b4e75a11def6720b5525",
-    "collected_at": "2027-01-01T19:01:25Z"
+    "collected_at": "2027-01-01T20:01:19Z"
   },
   "syncs": [],
   "images": [],
@@ -595,7 +595,7 @@
     }
   ],
   "snapshot": {
-    "at": "2027-01-01T19:01:25Z",
+    "at": "2027-01-01T20:01:19Z",
     "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.153",
     "behind": [
       {
@@ -605,7 +605,7 @@
       },
       {
         "repo": "dex",
-        "behind": 4,
+        "behind": 5,
         "oldest_at": "2027-01-01T10:35:24Z"
       },
       {
@@ -625,8 +625,8 @@
       },
       {
         "repo": "protobuf-specs",
-        "behind": 0,
-        "oldest_at": null
+        "behind": 1,
+        "oldest_at": "2027-01-01T19:23:23Z"
       },
       {
         "repo": "rekor-tiles",
@@ -1526,7 +1526,16 @@
         ]
       }
     ],
-    "open_prs": [],
+    "open_prs": [
+      {
+        "repo": "secure-sign-pqc-operator",
+        "pr": 172,
+        "title": "Generate each API package with its generated file's header year",
+        "author": "knrc",
+        "opened_at": "2027-01-01T19:51:22Z",
+        "kind": "other"
+      }
+    ],
     "pins": [
       {
         "date": "2027-01-01T10:15:53Z",
