@@ -2,8 +2,8 @@
   "schema": 1,
   "first": "2026-11-17",
   "last": "2027-01-02",
-  "last_collected_at": "2027-01-02T10:00:56Z",
-  "last_attempt_at": "2027-01-02T10:00:56Z",
+  "last_collected_at": "2027-01-02T11:01:23Z",
+  "last_attempt_at": "2027-01-02T11:01:23Z",
   "days": [
     {
       "date": "2026-11-17",
@@ -688,7 +688,7 @@
       "date": "2027-01-02",
       "status": "ok",
       "partial": true,
-      "run": "https://github.com/securesign-pqc/ci/actions/runs/53281696092",
+      "run": "https://github.com/securesign-pqc/ci/actions/runs/53287947940",
       "syncs": 3,
       "syncs_closed": 0,
       "upstream_commits": 25,
@@ -696,7 +696,7 @@
       "alphas": 1,
       "prs": 4,
       "hands_off": 4,
-      "runs": 20,
+      "runs": 21,
       "runs_failed": 0
     }
   ],
@@ -4015,7 +4015,7 @@
     },
     {
       "date": "2027-01-02",
-      "conclusion": null,
+      "conclusion": "success",
       "url": "https://github.com/securesign-pqc/ci/actions/runs/53273998043",
       "jobs": {
         "changes": "success",
@@ -4028,8 +4028,9 @@
         "microshift (5.0)": "success",
         "rebuild (dex)": "success",
         "rebuild (timestamp-authority)": "success",
+        "record": "success",
         "report": "success",
-        "soak": null,
+        "soak": "success",
         "vulns": "success"
       }
     }
@@ -4394,6 +4395,16 @@
       "sys_mib": "30.2",
       "kills": "14",
       "result": "pass"
+    },
+    {
+      "date": "2027-01-02T10:14:12Z",
+      "commit": "89eb4937fe2a",
+      "csv": "secure-sign-pqc-operator.v0.1.0-alpha.156",
+      "goroutines": "170",
+      "heap_mib": "13.1",
+      "sys_mib": "34.1",
+      "kills": "15",
+      "result": "pass"
     }
   ],
   "vulns": [
@@ -4701,7 +4712,7 @@
   ],
   "pins": [
     {
-      "date": "2027-01-01T10:15:53Z",
+      "date": "2027-01-02T10:15:30Z",
       "pin": "HI_GO_BUILDER",
       "policy": "follow",
       "state": "ok",
@@ -4713,7 +4724,7 @@
       "problem": ""
     },
     {
-      "date": "2027-01-01T10:15:53Z",
+      "date": "2027-01-02T10:15:30Z",
       "pin": "HI_CORE_RUNTIME",
       "policy": "follow",
       "state": "ok",
@@ -4725,7 +4736,7 @@
       "problem": ""
     },
     {
-      "date": "2027-01-01T10:15:53Z",
+      "date": "2027-01-02T10:15:30Z",
       "pin": "HI_NGINX",
       "policy": "follow",
       "state": "ok",
@@ -4737,7 +4748,7 @@
       "problem": ""
     },
     {
-      "date": "2027-01-01T10:15:53Z",
+      "date": "2027-01-02T10:15:30Z",
       "pin": "OPM",
       "policy": "release",
       "state": "ok",
@@ -4749,7 +4760,7 @@
       "problem": ""
     },
     {
-      "date": "2027-01-01T10:15:53Z",
+      "date": "2027-01-02T10:15:30Z",
       "pin": "KIND_NODE",
       "policy": "none",
       "state": "unwatched",
@@ -4761,7 +4772,7 @@
       "problem": ""
     },
     {
-      "date": "2027-01-01T10:15:53Z",
+      "date": "2027-01-02T10:15:30Z",
       "pin": "REGISTRY",
       "policy": "none",
       "state": "unwatched",
@@ -4773,7 +4784,7 @@
       "problem": ""
     },
     {
-      "date": "2027-01-01T10:15:53Z",
+      "date": "2027-01-02T10:15:30Z",
       "pin": "MICROSHIFT",
       "policy": "minor",
       "state": "ok",
@@ -4785,7 +4796,7 @@
       "problem": ""
     },
     {
-      "date": "2027-01-01T10:15:53Z",
+      "date": "2027-01-02T10:15:30Z",
       "pin": "Go",
       "policy": "go",
       "state": "ok",
