@@ -2,8 +2,8 @@
   "schema": 1,
   "first": "2026-11-17",
   "last": "2027-01-01",
-  "last_collected_at": "2027-01-01T23:01:10Z",
-  "last_attempt_at": "2027-01-01T23:01:10Z",
+  "last_collected_at": "2027-01-02T00:01:39Z",
+  "last_attempt_at": "2027-01-02T00:01:39Z",
   "days": [
     {
       "date": "2026-11-17",
@@ -672,8 +672,8 @@
     {
       "date": "2027-01-01",
       "status": "ok",
-      "partial": true,
-      "run": "https://github.com/securesign-pqc/ci/actions/runs/53213071791",
+      "partial": false,
+      "run": "https://github.com/securesign-pqc/ci/actions/runs/53219895171",
       "syncs": 0,
       "syncs_closed": 0,
       "upstream_commits": 0,
@@ -7198,8 +7198,8 @@
     {
       "date": "2027-01-01",
       "repo": "dex",
-      "behind": 6,
-      "age_hours": 12.43
+      "behind": 0,
+      "age_hours": null
     },
     {
       "date": "2027-01-01",
@@ -7222,8 +7222,8 @@
     {
       "date": "2027-01-01",
       "repo": "protobuf-specs",
-      "behind": 9,
-      "age_hours": 3.63
+      "behind": 0,
+      "age_hours": null
     },
     {
       "date": "2027-01-01",
@@ -7246,8 +7246,68 @@
     {
       "date": "2027-01-01",
       "repo": "timestamp-authority",
+      "behind": 0,
+      "age_hours": null
+    },
+    {
+      "date": "2027-01-02",
+      "repo": "cosign",
+      "behind": 0,
+      "age_hours": null
+    },
+    {
+      "date": "2027-01-02",
+      "repo": "dex",
+      "behind": 6,
+      "age_hours": 13.44
+    },
+    {
+      "date": "2027-01-02",
+      "repo": "fulcio",
+      "behind": 0,
+      "age_hours": null
+    },
+    {
+      "date": "2027-01-02",
+      "repo": "go-oidc",
+      "behind": 0,
+      "age_hours": null
+    },
+    {
+      "date": "2027-01-02",
+      "repo": "go-tuf",
+      "behind": 0,
+      "age_hours": null
+    },
+    {
+      "date": "2027-01-02",
+      "repo": "protobuf-specs",
+      "behind": 9,
+      "age_hours": 4.64
+    },
+    {
+      "date": "2027-01-02",
+      "repo": "rekor-tiles",
+      "behind": 0,
+      "age_hours": null
+    },
+    {
+      "date": "2027-01-02",
+      "repo": "sigstore",
+      "behind": 0,
+      "age_hours": null
+    },
+    {
+      "date": "2027-01-02",
+      "repo": "sigstore-go",
+      "behind": 0,
+      "age_hours": null
+    },
+    {
+      "date": "2027-01-02",
+      "repo": "timestamp-authority",
       "behind": 10,
-      "age_hours": 9.65
+      "age_hours": 10.66
     }
   ],
   "open_prs": [],

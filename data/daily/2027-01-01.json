@@ -2,16 +2,16 @@
   "schema": 1,
   "date": "2027-01-01",
   "status": "ok",
-  "partial": true,
+  "partial": false,
   "window": {
     "from": "2027-01-01T00:00:00Z",
     "to": "2027-01-02T00:00:00Z"
   },
   "run": {
-    "id": "53213071791",
-    "url": "https://github.com/securesign-pqc/ci/actions/runs/53213071791",
+    "id": "53219895171",
+    "url": "https://github.com/securesign-pqc/ci/actions/runs/53219895171",
     "ci": "8ea32caaa498c65a95e2b4e75a11def6720b5525",
-    "collected_at": "2027-01-01T23:01:10Z"
+    "collected_at": "2027-01-02T00:01:39Z"
   },
   "syncs": [],
   "images": [],
@@ -808,7 +808,7 @@
     }
   ],
   "snapshot": {
-    "at": "2027-01-01T23:01:10Z",
+    "at": "2027-01-02T00:01:39Z",
     "alpha": "secure-sign-pqc-operator.v0.1.0-alpha.155",
     "behind": [
       {
