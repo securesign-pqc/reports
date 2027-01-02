@@ -2,8 +2,8 @@
   "schema": 1,
   "first": "2026-11-17",
   "last": "2027-01-02",
-  "last_collected_at": "2027-01-02T00:02:29Z",
-  "last_attempt_at": "2027-01-02T00:02:29Z",
+  "last_collected_at": "2027-01-02T01:00:48Z",
+  "last_attempt_at": "2027-01-02T01:00:48Z",
   "days": [
     {
       "date": "2026-11-17",
@@ -688,7 +688,7 @@
       "date": "2027-01-02",
       "status": "ok",
       "partial": true,
-      "run": "https://github.com/securesign-pqc/ci/actions/runs/53219895171",
+      "run": "https://github.com/securesign-pqc/ci/actions/runs/53226465428",
       "syncs": 0,
       "syncs_closed": 0,
       "upstream_commits": 0,
@@ -696,7 +696,7 @@
       "alphas": 0,
       "prs": 0,
       "hands_off": 0,
-      "runs": 0,
+      "runs": 2,
       "runs_failed": 0
     }
   ],
@@ -7274,7 +7274,7 @@
       "date": "2027-01-02",
       "repo": "dex",
       "behind": 6,
-      "age_hours": 13.45
+      "age_hours": 14.42
     },
     {
       "date": "2027-01-02",
@@ -7298,7 +7298,7 @@
       "date": "2027-01-02",
       "repo": "protobuf-specs",
       "behind": 9,
-      "age_hours": 4.65
+      "age_hours": 5.62
     },
     {
       "date": "2027-01-02",
@@ -7322,7 +7322,7 @@
       "date": "2027-01-02",
       "repo": "timestamp-authority",
       "behind": 10,
-      "age_hours": 10.68
+      "age_hours": 11.65
     }
   ],
   "open_prs": [],
